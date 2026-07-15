@@ -1,0 +1,1516 @@
+<?xml version='1.0' encoding='utf-8'?>
+<score-partwise version="3.1">
+  <work>
+    <work-title>页面_song_430</work-title>
+  </work>
+  <part-list>
+    <score-part id="P1">
+      <part-name>简谱旋律</part-name>
+    </score-part>
+  </part-list>
+  <part id="P1">
+    <measure number="1">
+      <attributes>
+        <divisions>4</divisions>
+        <key>
+          <fifths>0</fifths>
+        </key>
+        <time>
+          <beats>4</beats>
+          <beat-type>4</beat-type>
+        </time>
+      </attributes>
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <lyric number="1">
+          <text>正</text>
+        </lyric>
+        <lyric number="2">
+          <text>三</text>
+        </lyric>
+        <lyric number="3">
+          <text>五</text>
+        </lyric>
+        <lyric number="4">
+          <text>六</text>
+        </lyric>
+        <lyric number="5">
+          <text>七</text>
+        </lyric>
+        <lyric number="6">
+          <text>九</text>
+        </lyric>
+        <lyric number="7">
+          <text>十</text>
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <lyric number="1">
+          <text>月</text>
+        </lyric>
+        <lyric number="2">
+          <text>月</text>
+        </lyric>
+        <lyric number="3">
+          <text>月</text>
+        </lyric>
+        <lyric number="4">
+          <text>月</text>
+        </lyric>
+        <lyric number="5">
+          <text>月</text>
+        </lyric>
+        <lyric number="6">
+          <text>月</text>
+        </lyric>
+        <lyric number="7">
+          <text>月</text>
+        </lyric>
+        <lyric number="8">
+          <text>月</text>
+        </lyric>
+        <lyric number="9">
+          <text>月</text>
+        </lyric>
+        <lyric number="10">
+          <text>月</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="2">
+      <attributes>
+        <time>
+          <beats>4</beats>
+          <beat-type>4</beat-type>
+        </time>
+      </attributes>
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <lyric number="1">
+          <text>探</text>
+        </lyric>
+        <lyric number="2">
+          <text>探</text>
+        </lyric>
+        <lyric number="3">
+          <text>探</text>
+        </lyric>
+        <lyric number="4">
+          <text>探</text>
+        </lyric>
+        <lyric number="5">
+          <text>探</text>
+        </lyric>
+        <lyric number="6">
+          <text>探</text>
+        </lyric>
+        <lyric number="7">
+          <text>探</text>
+        </lyric>
+        <lyric number="8">
+          <text>探</text>
+        </lyric>
+        <lyric number="9">
+          <text>探</text>
+        </lyric>
+        <lyric number="10">
+          <text>探</text>
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>G</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <lyric number="1">
+          <text>妹</text>
+        </lyric>
+        <lyric number="2">
+          <text>妹</text>
+        </lyric>
+        <lyric number="3">
+          <text>妺</text>
+        </lyric>
+        <lyric number="4">
+          <text>妺</text>
+        </lyric>
+        <lyric number="5">
+          <text>妹</text>
+        </lyric>
+        <lyric number="6">
+          <text>妹</text>
+        </lyric>
+        <lyric number="7">
+          <text>妹</text>
+        </lyric>
+        <lyric number="8">
+          <text>妺</text>
+        </lyric>
+        <lyric number="9">
+          <text>妺</text>
+        </lyric>
+        <lyric number="10">
+          <text>妹</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="3">
+      <attributes>
+        <time>
+          <beats>4</beats>
+          <beat-type>4</beat-type>
+        </time>
+      </attributes>
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <lyric number="1">
+          <text>是</text>
+        </lyric>
+        <lyric number="2">
+          <text>菱</text>
+        </lyric>
+        <lyric number="3">
+          <text>是</text>
+        </lyric>
+        <lyric number="4">
+          <text>午</text>
+        </lyric>
+        <lyric number="5">
+          <text>是</text>
+        </lyric>
+        <lyric number="6">
+          <text>七</text>
+        </lyric>
+        <lyric number="7">
+          <text>立</text>
+        </lyric>
+        <lyric number="8">
+          <text>九</text>
+        </lyric>
+        <lyric number="9">
+          <text>小</text>
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <lyric number="1">
+          <text>新</text>
+        </lyric>
+        <lyric number="2">
+          <text>花</text>
+        </lyric>
+        <lyric number="3">
+          <text>清</text>
+        </lyric>
+        <lyric number="4">
+          <text>月，</text>
+        </lyric>
+        <lyric number="5">
+          <text>端</text>
+        </lyric>
+        <lyric number="6">
+          <text>热</text>
+        </lyric>
+        <lyric number="7">
+          <text>月</text>
+        </lyric>
+        <lyric number="8">
+          <text>了</text>
+        </lyric>
+        <lyric number="9">
+          <text>重</text>
+        </lyric>
+        <lyric number="10">
+          <text>阳</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="4">
+      <attributes>
+        <time>
+          <beats>4</beats>
+          <beat-type>4</beat-type>
+        </time>
+      </attributes>
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <lyric number="1">
+          <text>年，</text>
+        </lyric>
+        <lyric number="2">
+          <text>照，</text>
+        </lyric>
+        <lyric number="3">
+          <text>明，</text>
+        </lyric>
+        <lyric number="4">
+          <text>阳，</text>
+        </lyric>
+        <lyric number="5">
+          <text>天，</text>
+        </lyric>
+        <lyric number="6">
+          <text>七，</text>
+        </lyric>
+        <lyric number="7">
+          <text>秋，</text>
+        </lyric>
+        <lyric number="8">
+          <text>阳，</text>
+        </lyric>
+        <lyric number="9">
+          <text>春，</text>
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>G</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+      </note>
+    </measure>
+    <measure number="5">
+      <attributes>
+        <time>
+          <beats>4</beats>
+          <beat-type>4</beat-type>
+        </time>
+      </attributes>
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <lyric number="1">
+          <text>牛</text>
+        </lyric>
+        <lyric number="2">
+          <text>哥</text>
+        </lyric>
+        <lyric number="3">
+          <text>哥</text>
+        </lyric>
+        <lyric number="4">
+          <text>娘</text>
+        </lyric>
+        <lyric number="5">
+          <text>糥</text>
+        </lyric>
+        <lyric number="6">
+          <text>牛</text>
+        </lyric>
+        <lyric number="7">
+          <text>天</text>
+        </lyric>
+        <lyric number="8">
+          <text>家</text>
+        </lyric>
+        <lyric number="9">
+          <text>菊</text>
+        </lyric>
+        <lyric number="10">
+          <text>手</text>
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <lyric number="1">
+          <text>郎</text>
+        </lyric>
+        <lyric number="2">
+          <text>与</text>
+        </lyric>
+        <lyric number="3">
+          <text>与</text>
+        </lyric>
+        <lyric number="4">
+          <text>娘</text>
+        </lyric>
+        <lyric number="5">
+          <text>米</text>
+        </lyric>
+        <lyric number="6">
+          <text>郎</text>
+        </lyric>
+        <lyric number="7">
+          <text>上</text>
+        </lyric>
+        <lyric number="8">
+          <text>冢</text>
+        </lyric>
+        <lyric number="9">
+          <text>子</text>
+        </lyric>
+        <lyric number="10">
+          <text>拿</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="6">
+      <attributes>
+        <time>
+          <beats>4</beats>
+          <beat-type>4</beat-type>
+        </time>
+      </attributes>
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <lyric number="1">
+          <text>娃</text>
+        </lyric>
+        <lyric number="2">
+          <text>妺</text>
+        </lyric>
+        <lyric number="3">
+          <text>妹</text>
+        </lyric>
+        <lyric number="4">
+          <text>庙</text>
+        </lyric>
+        <lyric number="5">
+          <text>粽、</text>
+        </lyric>
+        <lyric number="6">
+          <text>娃</text>
+        </lyric>
+        <lyric number="7">
+          <text>牛</text>
+        </lyric>
+        <lyric number="8">
+          <text>户</text>
+        </lyric>
+        <lyric number="9">
+          <text>做</text>
+        </lyric>
+        <lyric number="10">
+          <text>绣</text>
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>G</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <lyric number="1">
+          <text>子</text>
+        </lyric>
+        <lyric number="2">
+          <text>妹</text>
+        </lyric>
+        <lyric number="3">
+          <text>妹</text>
+        </lyric>
+        <lyric number="4">
+          <text>里</text>
+        </lyric>
+        <lyric number="5">
+          <text>子</text>
+        </lyric>
+        <lyric number="6">
+          <text>子</text>
+        </lyric>
+        <lyric number="7">
+          <text>郎</text>
+        </lyric>
+        <lyric number="8">
+          <text>户</text>
+        </lyric>
+        <lyric number="9">
+          <text>酒</text>
+        </lyric>
+        <lyric number="10">
+          <text>花</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="7">
+      <attributes>
+        <time>
+          <beats>4</beats>
+          <beat-type>4</beat-type>
+        </time>
+      </attributes>
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <lyric number="1">
+          <text>去</text>
+        </lyric>
+        <lyric number="2">
+          <text>绑</text>
+        </lyric>
+        <lyric number="3">
+          <text>上</text>
+        </lyric>
+        <lyric number="4">
+          <text>把</text>
+        </lyric>
+        <lyric number="5">
+          <text>白</text>
+        </lyric>
+        <lyric number="6">
+          <text>买</text>
+        </lyric>
+        <lyric number="7">
+          <text>配</text>
+        </lyric>
+        <lyric number="8">
+          <text>喂</text>
+        </lyric>
+        <lyric number="9">
+          <text>酒</text>
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <lyric number="1">
+          <text>拜</text>
+        </lyric>
+        <lyric number="2">
+          <text>花</text>
+        </lyric>
+        <lyric number="3">
+          <text>坟</text>
+        </lyric>
+        <lyric number="4">
+          <text>香</text>
+        </lyric>
+        <lyric number="5">
+          <text>沙</text>
+        </lyric>
+        <lyric number="6">
+          <text>蒲</text>
+        </lyric>
+        <lyric number="7">
+          <text>织</text>
+        </lyric>
+        <lyric number="8">
+          <text>耕</text>
+        </lyric>
+        <lyric number="9">
+          <text>喷</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="8">
+      <attributes>
+        <time>
+          <beats>4</beats>
+          <beat-type>4</beat-type>
+        </time>
+      </attributes>
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <lyric number="1">
+          <text>年，</text>
+        </lyric>
+        <lyric number="2">
+          <text>轿，</text>
+        </lyric>
+        <lyric number="3">
+          <text>茔，</text>
+        </lyric>
+        <lyric number="4">
+          <text>插，</text>
+        </lyric>
+        <lyric number="5">
+          <text>糖，</text>
+        </lyric>
+        <lyric number="6">
+          <text>扇，</text>
+        </lyric>
+        <lyric number="7">
+          <text>女，</text>
+        </lyric>
+        <lyric number="8">
+          <text>牛，</text>
+        </lyric>
+        <lyric number="9">
+          <text>香，</text>
+        </lyric>
+        <lyric number="10">
+          <text>巾，</text>
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>G</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+      </note>
+    </measure>
+    <measure number="9">
+      <attributes>
+        <time>
+          <beats>4</beats>
+          <beat-type>4</beat-type>
+        </time>
+      </attributes>
+      <note>
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <lyric number="1">
+          <text>只</text>
+        </lyric>
+        <lyric number="2">
+          <text>奴</text>
+        </lyric>
+        <lyric number="3">
+          <text>自</text>
+        </lyric>
+        <lyric number="4">
+          <text>虽</text>
+        </lyric>
+        <lyric number="5">
+          <text>薄</text>
+        </lyric>
+        <lyric number="6">
+          <text>不</text>
+        </lyric>
+        <lyric number="7">
+          <text>今</text>
+        </lyric>
+        <lyric number="8">
+          <text>虽</text>
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <type>16th</type>
+        <lyric number="1">
+          <text>在</text>
+        </lyric>
+        <lyric number="2">
+          <text>家</text>
+        </lyric>
+        <lyric number="3">
+          <text>走</text>
+        </lyric>
+        <lyric number="4">
+          <text>在</text>
+        </lyric>
+        <lyric number="5">
+          <text>说</text>
+        </lyric>
+        <lyric number="6">
+          <text>扇</text>
+        </lyric>
+        <lyric number="7">
+          <text>干</text>
+        </lyric>
+        <lyric number="8">
+          <text>年</text>
+        </lyric>
+        <lyric number="9">
+          <text>说</text>
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>D</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <type>16th</type>
+        <lyric number="1">
+          <text>我</text>
+        </lyric>
+        <lyric number="2">
+          <text>在</text>
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <lyric number="1">
+          <text>大！</text>
+        </lyric>
+        <lyric number="2">
+          <text>中</text>
+        </lyric>
+        <lyric number="3">
+          <text>大</text>
+        </lyric>
+        <lyric number="4">
+          <text>不</text>
+        </lyric>
+        <lyric number="5">
+          <text>铜</text>
+        </lyric>
+        <lyric number="6">
+          <text>亏</text>
+        </lyric>
+        <lyric number="7">
+          <text>种</text>
+        </lyric>
+        <lyric number="8">
+          <text>你</text>
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <lyric number="1">
+          <text>门</text>
+        </lyric>
+        <lyric number="2">
+          <text>途</text>
+        </lyric>
+        <lyric number="3">
+          <text>门</text>
+        </lyric>
+        <lyric number="4">
+          <text>想</text>
+        </lyric>
+        <lyric number="5">
+          <text>丝</text>
+        </lyric>
+        <lyric number="6">
+          <text>心</text>
+        </lyric>
+        <lyric number="7">
+          <text>不</text>
+        </lyric>
+        <lyric number="8">
+          <text>不</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="10">
+      <attributes>
+        <time>
+          <beats>4</beats>
+          <beat-type>4</beat-type>
+        </time>
+      </attributes>
+      <note>
+        <pitch>
+          <step>D</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <lyric number="1">
+          <text>站</text>
+        </lyric>
+        <lyric number="2">
+          <text>身</text>
+        </lyric>
+        <lyric number="3">
+          <text>路</text>
+        </lyric>
+        <lyric number="4">
+          <text>站</text>
+        </lyric>
+        <lyric number="5">
+          <text>吃</text>
+        </lyric>
+        <lyric number="6">
+          <text>缠</text>
+        </lyric>
+        <lyric number="7">
+          <text>事</text>
+        </lyric>
+        <lyric number="8">
+          <text>上</text>
+        </lyric>
+        <lyric number="9">
+          <text>渴</text>
+        </lyric>
+        <lyric number="10">
+          <text>巧），</text>
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>D</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <lyric number="1">
+          <text>（哪），</text>
+        </lyric>
+        <lyric number="2">
+          <text>（哪），</text>
+        </lyric>
+        <lyric number="3">
+          <text>（哇），</text>
+        </lyric>
+        <lyric number="4">
+          <text>（哪），</text>
+        </lyric>
+        <lyric number="5">
+          <text>（啊），</text>
+        </lyric>
+        <lyric number="6">
+          <text>（哪），</text>
+        </lyric>
+        <lyric number="7">
+          <text>（呀），</text>
+        </lyric>
+        <lyric number="8">
+          <text>（啊），</text>
+        </lyric>
+        <lyric number="9">
+          <text>（呀），</text>
+        </lyric>
+      </note>
+      <note>
+        <rest />
+        <duration>2</duration>
+        <type>eighth</type>
+      </note>
+      <note>
+        <pitch>
+          <step>A</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>1</duration>
+        <type>16th</type>
+        <lyric number="1">
+          <text>（我</text>
+        </lyric>
+        <lyric number="2">
+          <text>（我</text>
+        </lyric>
+        <lyric number="3">
+          <text>（我</text>
+        </lyric>
+        <lyric number="4">
+          <text>（我</text>
+        </lyric>
+        <lyric number="5">
+          <text>（我</text>
+        </lyric>
+        <lyric number="6">
+          <text>（我</text>
+        </lyric>
+        <lyric number="7">
+          <text>（我</text>
+        </lyric>
+        <lyric number="8">
+          <text>（我</text>
+        </lyric>
+        <lyric number="9">
+          <text>（我</text>
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>A</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>1</duration>
+        <type>16th</type>
+        <lyric number="1">
+          <text>的</text>
+        </lyric>
+        <lyric number="2">
+          <text>的</text>
+        </lyric>
+        <lyric number="3">
+          <text>的</text>
+        </lyric>
+        <lyric number="4">
+          <text>的</text>
+        </lyric>
+        <lyric number="5">
+          <text>的</text>
+        </lyric>
+        <lyric number="6">
+          <text>的</text>
+        </lyric>
+        <lyric number="7">
+          <text>的</text>
+        </lyric>
+        <lyric number="8">
+          <text>的</text>
+        </lyric>
+        <lyric number="9">
+          <text>的</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="11">
+      <attributes>
+        <time>
+          <beats>4</beats>
+          <beat-type>4</beat-type>
+        </time>
+      </attributes>
+      <note>
+        <pitch>
+          <step>D</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <lyric number="1">
+          <text>哥</text>
+        </lyric>
+        <lyric number="2">
+          <text>哥</text>
+        </lyric>
+        <lyric number="3">
+          <text>哥</text>
+        </lyric>
+        <lyric number="4">
+          <text>哥</text>
+        </lyric>
+        <lyric number="5">
+          <text>哥</text>
+        </lyric>
+        <lyric number="6">
+          <text>哥</text>
+        </lyric>
+        <lyric number="7">
+          <text>哥</text>
+        </lyric>
+        <lyric number="8">
+          <text>哥</text>
+        </lyric>
+        <lyric number="9">
+          <text>哥</text>
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>D</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <lyric number="1">
+          <text>啊</text>
+        </lyric>
+        <lyric number="2">
+          <text>啊</text>
+        </lyric>
+        <lyric number="3">
+          <text>啊</text>
+        </lyric>
+        <lyric number="4">
+          <text>啊</text>
+        </lyric>
+        <lyric number="5">
+          <text>啊</text>
+        </lyric>
+        <lyric number="6">
+          <text>啊</text>
+        </lyric>
+        <lyric number="7">
+          <text>啊</text>
+        </lyric>
+        <lyric number="8">
+          <text>啊</text>
+        </lyric>
+      </note>
+      <note>
+        <rest />
+        <duration>2</duration>
+        <type>eighth</type>
+      </note>
+      <note>
+        <pitch>
+          <step>A</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>1</duration>
+        <type>16th</type>
+        <lyric number="1">
+          <text>我</text>
+        </lyric>
+        <lyric number="2">
+          <text>我</text>
+        </lyric>
+        <lyric number="3">
+          <text>我</text>
+        </lyric>
+        <lyric number="4">
+          <text>我</text>
+        </lyric>
+        <lyric number="5">
+          <text>我</text>
+        </lyric>
+        <lyric number="6">
+          <text>我</text>
+        </lyric>
+        <lyric number="7">
+          <text>我</text>
+        </lyric>
+        <lyric number="8">
+          <text>我</text>
+        </lyric>
+        <lyric number="9">
+          <text>我</text>
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>A</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>1</duration>
+        <type>16th</type>
+        <lyric number="1">
+          <text>的</text>
+        </lyric>
+        <lyric number="2">
+          <text>的</text>
+        </lyric>
+        <lyric number="3">
+          <text>的</text>
+        </lyric>
+        <lyric number="4">
+          <text>的</text>
+        </lyric>
+        <lyric number="5">
+          <text>的</text>
+        </lyric>
+        <lyric number="6">
+          <text>的</text>
+        </lyric>
+        <lyric number="7">
+          <text>的</text>
+        </lyric>
+        <lyric number="8">
+          <text>的</text>
+        </lyric>
+        <lyric number="9">
+          <text>的</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="12">
+      <attributes>
+        <time>
+          <beats>4</beats>
+          <beat-type>4</beat-type>
+        </time>
+      </attributes>
+      <note>
+        <pitch>
+          <step>D</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <lyric number="1">
+          <text>哥</text>
+        </lyric>
+        <lyric number="2">
+          <text>哥</text>
+        </lyric>
+        <lyric number="3">
+          <text>哥</text>
+        </lyric>
+        <lyric number="4">
+          <text>哥</text>
+        </lyric>
+        <lyric number="5">
+          <text>哥</text>
+        </lyric>
+        <lyric number="6">
+          <text>哥），</text>
+        </lyric>
+        <lyric number="7">
+          <text>哥</text>
+        </lyric>
+        <lyric number="8">
+          <text>哥</text>
+        </lyric>
+        <lyric number="9">
+          <text>哥</text>
+        </lyric>
+        <lyric number="10">
+          <text>哥），</text>
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>D</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <lyric number="1">
+          <text>啊），</text>
+        </lyric>
+        <lyric number="2">
+          <text>啊），</text>
+        </lyric>
+        <lyric number="3">
+          <text>啊），</text>
+        </lyric>
+        <lyric number="4">
+          <text>啊），</text>
+        </lyric>
+        <lyric number="5">
+          <text>啊），</text>
+        </lyric>
+        <lyric number="6">
+          <text>啊），</text>
+        </lyric>
+        <lyric number="7">
+          <text>啊），</text>
+        </lyric>
+        <lyric number="8">
+          <text>啊），</text>
+        </lyric>
+      </note>
+      <note>
+        <rest />
+        <duration>4</duration>
+        <type>quarter</type>
+      </note>
+    </measure>
+    <measure number="13">
+      <attributes>
+        <time>
+          <beats>4</beats>
+          <beat-type>4</beat-type>
+        </time>
+      </attributes>
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <lyric number="1">
+          <text>拜</text>
+        </lyric>
+        <lyric number="2">
+          <text>惹、</text>
+        </lyric>
+        <lyric number="3">
+          <text>紧、</text>
+        </lyric>
+        <lyric number="4">
+          <text>照</text>
+        </lyric>
+        <lyric number="5">
+          <text>捎</text>
+        </lyric>
+        <lyric number="6">
+          <text>二</text>
+        </lyric>
+        <lyric number="7">
+          <text>隔</text>
+        </lyric>
+        <lyric number="8">
+          <text>明</text>
+        </lyric>
+        <lyric number="9">
+          <text>舀</text>
+        </lyric>
+        <lyric number="10">
+          <text>鸳</text>
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <type>16th</type>
+        <lyric number="1">
+          <text>的</text>
+        </lyric>
+        <lyric number="2">
+          <text>里</text>
+        </lyric>
+        <lyric number="3">
+          <text>喊</text>
+        </lyric>
+        <lyric number="4">
+          <text>的</text>
+        </lyric>
+        <lyric number="5">
+          <text>点</text>
+        </lyric>
+        <lyric number="6">
+          <text>人</text>
+        </lyric>
+        <lyric number="7">
+          <text>在</text>
+        </lyric>
+        <lyric number="8">
+          <text>年</text>
+        </lyric>
+        <lyric number="9">
+          <text>点</text>
+        </lyric>
+        <lyric number="10">
+          <text>鸯</text>
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>A</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>1</duration>
+        <type>16th</type>
+        <lyric number="1">
+          <text>我</text>
+        </lyric>
+        <lyric number="2">
+          <text>我</text>
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>A</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>1</duration>
+        <type>16th</type>
+        <lyric number="1">
+          <text>什</text>
+        </lyric>
+        <lyric number="2">
+          <text>呵</text>
+        </lyric>
+        <lyric number="3">
+          <text>不</text>
+        </lyric>
+        <lyric number="4">
+          <text>两</text>
+        </lyric>
+        <lyric number="5">
+          <text>你</text>
+        </lyric>
+        <lyric number="6">
+          <text>扇</text>
+        </lyric>
+        <lyric number="7">
+          <text>两</text>
+        </lyric>
+        <lyric number="8">
+          <text>可</text>
+        </lyric>
+        <lyric number="9">
+          <text>你</text>
+        </lyric>
+        <lyric number="10">
+          <text>绣</text>
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <type>16th</type>
+      </note>
+      <note>
+        <pitch>
+          <step>G</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>1</duration>
+        <type>16th</type>
+        <lyric number="1">
+          <text>么</text>
+        </lyric>
+        <lyric number="2">
+          <text>呵</text>
+        </lyric>
+        <lyric number="3">
+          <text>凑</text>
+        </lyric>
+        <lyric number="4">
+          <text>眼</text>
+        </lyric>
+        <lyric number="5">
+          <text>尝</text>
+        </lyric>
+        <lyric number="6">
+          <text>风</text>
+        </lyric>
+        <lyric number="7">
+          <text>岸</text>
+        </lyric>
+        <lyric number="8">
+          <text>咋</text>
+        </lyric>
+        <lyric number="9">
+          <text>尝</text>
+        </lyric>
+        <lyric number="10">
+          <text>的</text>
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <type>16th</type>
+      </note>
+    </measure>
+    <measure number="14">
+      <attributes>
+        <time>
+          <beats>4</beats>
+          <beat-type>4</beat-type>
+        </time>
+      </attributes>
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <lyric number="1">
+          <text>年</text>
+        </lyric>
+        <lyric number="2">
+          <text>笑</text>
+        </lyric>
+        <lyric number="3">
+          <text>声</text>
+        </lyric>
+        <lyric number="4">
+          <text>花</text>
+        </lyric>
+        <lyric number="5">
+          <text>尝</text>
+        </lyric>
+        <lyric number="6">
+          <text>玩</text>
+        </lyric>
+        <lyric number="7">
+          <text>里</text>
+        </lyric>
+        <lyric number="8">
+          <text>收</text>
+        </lyric>
+        <lyric number="9">
+          <text>尝</text>
+        </lyric>
+        <lyric number="10">
+          <text>新</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="15">
+      <attributes>
+        <time>
+          <beats>4</beats>
+          <beat-type>4</beat-type>
+        </time>
+      </attributes>
+      <note>
+        <pitch>
+          <step>D</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <lyric number="1">
+          <text>（哥</text>
+        </lyric>
+        <lyric number="2">
+          <text>（哥</text>
+        </lyric>
+        <lyric number="3">
+          <text>（哥</text>
+        </lyric>
+        <lyric number="4">
+          <text>（哥</text>
+        </lyric>
+        <lyric number="5">
+          <text>（哥</text>
+        </lyric>
+        <lyric number="6">
+          <text>（哥</text>
+        </lyric>
+        <lyric number="7">
+          <text>（哥</text>
+        </lyric>
+        <lyric number="8">
+          <text>（哥</text>
+        </lyric>
+        <lyric number="9">
+          <text>（哥</text>
+        </lyric>
+        <lyric number="10">
+          <text>（哥</text>
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>D</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <type>16th</type>
+        <lyric number="1">
+          <text>哥</text>
+        </lyric>
+        <lyric number="2">
+          <text>哥</text>
+        </lyric>
+        <lyric number="3">
+          <text>哥</text>
+        </lyric>
+        <lyric number="4">
+          <text>哥</text>
+        </lyric>
+        <lyric number="5">
+          <text>哥</text>
+        </lyric>
+        <lyric number="6">
+          <text>哥</text>
+        </lyric>
+        <lyric number="7">
+          <text>哥</text>
+        </lyric>
+        <lyric number="8">
+          <text>哥</text>
+        </lyric>
+        <lyric number="9">
+          <text>哥</text>
+        </lyric>
+        <lyric number="10">
+          <text>哥</text>
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>A</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>1</duration>
+        <type>16th</type>
+      </note>
+      <note>
+        <pitch>
+          <step>G</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <lyric number="1">
+          <text>哟）。</text>
+        </lyric>
+        <lyric number="2">
+          <text>哟）。</text>
+        </lyric>
+        <lyric number="3">
+          <text>哟）。</text>
+        </lyric>
+        <lyric number="4">
+          <text>哟）。</text>
+        </lyric>
+        <lyric number="5">
+          <text>哟）。</text>
+        </lyric>
+        <lyric number="6">
+          <text>哟）。</text>
+        </lyric>
+        <lyric number="7">
+          <text>哟）。</text>
+        </lyric>
+        <lyric number="8">
+          <text>哟）。</text>
+        </lyric>
+        <lyric number="9">
+          <text>哟）。</text>
+        </lyric>
+        <lyric number="10">
+          <text>哟）。</text>
+        </lyric>
+      </note>
+    </measure>
+  </part>
+</score-partwise>
