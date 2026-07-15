@@ -23,14 +23,9 @@ See Important Note below for more details.
 
 ```
 .
-├── lyrics-included/
-│   ├── guangdong/
-│   ├── jiangsu1/
-│   └── jiangsu2/
-└── melody-only/
-    ├── hainan/
-    ├── hebei1/
-    ├── hebei2/
+└── lyrics-included/
+    ├── beijing/
+    ├── guangdong/
     ├── ...
     └── tianjin/
 
