@@ -1,8 +1,8 @@
 {
   "schema": "folkmeta-release-assets/1",
   "dataset_version": "v261103",
-  "tag": "v261103",
-  "release_url": "https://github.com/m-july/Anthology-of-Chinese-Folk-Songs-v261103/releases/tag/v261103",
+  "tag": "v261104",
+  "release_url": "https://github.com/m-july/Anthology-of-Chinese-Folk-Songs/releases/tag/v261104",
   "asset_paths_base": "dataset root",
   "packages": [
     {
@@ -12,7 +12,7 @@
         "beijing"
       ],
       "filename": "ACFS-v261103-scores-beijing.zip",
-      "url": "https://github.com/m-july/Anthology-of-Chinese-Folk-Songs-v261103/releases/download/v261103/ACFS-v261103-scores-beijing.zip",
+      "url": "https://github.com/m-july/Anthology-of-Chinese-Folk-Songs/releases/download/v261104/ACFS-v261103-scores-beijing.zip",
       "bytes": 71663966,
       "sha256": "01636693fe96c3497565ff3bd2170ba516bad4d9f20e21f6985d69b5ffd2a94a",
       "archive_members": 1548,
@@ -28,7 +28,7 @@
         "guangdong"
       ],
       "filename": "ACFS-v261103-scores-guangdong.zip",
-      "url": "https://github.com/m-july/Anthology-of-Chinese-Folk-Songs-v261103/releases/download/v261103/ACFS-v261103-scores-guangdong.zip",
+      "url": "https://github.com/m-july/Anthology-of-Chinese-Folk-Songs/releases/download/v261104/ACFS-v261103-scores-guangdong.zip",
       "bytes": 61954050,
       "sha256": "89b733cd0e1695eb80d33fb40b8432995a0eb19caa520d2f42e6f6c22e127f66",
       "archive_members": 3219,
@@ -44,7 +44,7 @@
         "hainan"
       ],
       "filename": "ACFS-v261103-scores-hainan.zip",
-      "url": "https://github.com/m-july/Anthology-of-Chinese-Folk-Songs-v261103/releases/download/v261103/ACFS-v261103-scores-hainan.zip",
+      "url": "https://github.com/m-july/Anthology-of-Chinese-Folk-Songs/releases/download/v261104/ACFS-v261103-scores-hainan.zip",
       "bytes": 48102745,
       "sha256": "37197c3746297c0bd2c75bf28da20a1d9a85f7b81c2974f053879f0f44639da3",
       "archive_members": 2877,
@@ -61,7 +61,7 @@
         "hebei2"
       ],
       "filename": "ACFS-v261103-scores-hebei.zip",
-      "url": "https://github.com/m-july/Anthology-of-Chinese-Folk-Songs-v261103/releases/download/v261103/ACFS-v261103-scores-hebei.zip",
+      "url": "https://github.com/m-july/Anthology-of-Chinese-Folk-Songs/releases/download/v261104/ACFS-v261103-scores-hebei.zip",
       "bytes": 84956089,
       "sha256": "164eda0e3f59b6e189fd35e76e55232ad7316ca60900ba10a3099976298b2628",
       "archive_members": 3600,
@@ -77,7 +77,7 @@
         "henan"
       ],
       "filename": "ACFS-v261103-scores-henan.zip",
-      "url": "https://github.com/m-july/Anthology-of-Chinese-Folk-Songs-v261103/releases/download/v261103/ACFS-v261103-scores-henan.zip",
+      "url": "https://github.com/m-july/Anthology-of-Chinese-Folk-Songs/releases/download/v261104/ACFS-v261103-scores-henan.zip",
       "bytes": 135873172,
       "sha256": "6f8d7f092646e919f68cc7bf2acc7960a8cb10ca23958f4e2d6f000749cfe020",
       "archive_members": 2961,
@@ -94,7 +94,7 @@
         "jiangsu2"
       ],
       "filename": "ACFS-v261103-scores-jiangsu.zip",
-      "url": "https://github.com/m-july/Anthology-of-Chinese-Folk-Songs-v261103/releases/download/v261103/ACFS-v261103-scores-jiangsu.zip",
+      "url": "https://github.com/m-july/Anthology-of-Chinese-Folk-Songs/releases/download/v261104/ACFS-v261103-scores-jiangsu.zip",
       "bytes": 79741218,
       "sha256": "50ad059f1ba8f2c6d37ee80c4d3c132bfad735d432b4a2bd9835edd9dc9632a0",
       "archive_members": 4272,
@@ -110,7 +110,7 @@
         "jilin"
       ],
       "filename": "ACFS-v261103-scores-jilin.zip",
-      "url": "https://github.com/m-july/Anthology-of-Chinese-Folk-Songs-v261103/releases/download/v261103/ACFS-v261103-scores-jilin.zip",
+      "url": "https://github.com/m-july/Anthology-of-Chinese-Folk-Songs/releases/download/v261104/ACFS-v261103-scores-jilin.zip",
       "bytes": 58764948,
       "sha256": "2750cd7bfbf0f6601f27dee504e42f4b9c04c4262c15febf335b702947e9bc3e",
       "archive_members": 2595,
@@ -127,7 +127,7 @@
         "shaanxi2"
       ],
       "filename": "ACFS-v261103-scores-shaanxi.zip",
-      "url": "https://github.com/m-july/Anthology-of-Chinese-Folk-Songs-v261103/releases/download/v261103/ACFS-v261103-scores-shaanxi.zip",
+      "url": "https://github.com/m-july/Anthology-of-Chinese-Folk-Songs/releases/download/v261104/ACFS-v261103-scores-shaanxi.zip",
       "bytes": 112201672,
       "sha256": "763b606a0d4d9b1d58f74bef0f355d4d4480ad9a7bd6f8ffa7c58d1ee954e769",
       "archive_members": 3927,
@@ -143,7 +143,7 @@
         "shanghai"
       ],
       "filename": "ACFS-v261103-scores-shanghai.zip",
-      "url": "https://github.com/m-july/Anthology-of-Chinese-Folk-Songs-v261103/releases/download/v261103/ACFS-v261103-scores-shanghai.zip",
+      "url": "https://github.com/m-july/Anthology-of-Chinese-Folk-Songs/releases/download/v261104/ACFS-v261103-scores-shanghai.zip",
       "bytes": 70746300,
       "sha256": "97daf53687afc6d316b4b39f66d99f3b665f6172b99692b7554ca9dfe76300f1",
       "archive_members": 2493,
@@ -159,7 +159,7 @@
         "sichuan1"
       ],
       "filename": "ACFS-v261103-scores-sichuan.zip",
-      "url": "https://github.com/m-july/Anthology-of-Chinese-Folk-Songs-v261103/releases/download/v261103/ACFS-v261103-scores-sichuan.zip",
+      "url": "https://github.com/m-july/Anthology-of-Chinese-Folk-Songs/releases/download/v261104/ACFS-v261103-scores-sichuan.zip",
       "bytes": 59941755,
       "sha256": "90c326930ec170672a563f6708075fab3718ff8cb7a663fa6dd0f2ef620654ec",
       "archive_members": 2121,
@@ -175,7 +175,7 @@
         "tianjin"
       ],
       "filename": "ACFS-v261103-scores-tianjin.zip",
-      "url": "https://github.com/m-july/Anthology-of-Chinese-Folk-Songs-v261103/releases/download/v261103/ACFS-v261103-scores-tianjin.zip",
+      "url": "https://github.com/m-july/Anthology-of-Chinese-Folk-Songs/releases/download/v261104/ACFS-v261103-scores-tianjin.zip",
       "bytes": 57413298,
       "sha256": "93a862177c9c424b03f463f7ee5c36f1e17f827c22f38dd1139beee4a9689efd",
       "archive_members": 1828,

@@ -1,12 +1,12 @@
 # Changelog
 
-## Maintained main-repository layout — 2026-11-04
+## v261104 — 2026-11-04 (distribution update)
 
-- Continued `m-july/Anthology-of-Chinese-Folk-Songs` as the maintained latest repository, preserving its existing commit history and the v260715 snapshot.
-- Replaced the current tracked score tree with the v261103 metadata, tools and documentation. Existing local score files remain on disk and are ignored; old score blobs remain in historical commits.
-- Retained all v261103 province ZIP URLs and manifests in `m-july/Anthology-of-Chinese-Folk-Songs-v261103`; no published attachment is rebuilt or relocated by this change.
-- Kept metadata records, schemas, quality reports, query/verification tools and score inventories byte-identical to the version-repository source. Updated only repository-facing documentation, ignore-rule commentary, distribution provenance and repository checksums.
-- Documented shallow cloning, the difference between current repository checksums and frozen Release checksums, and the maintainer's publish/archive steps. Future data Releases are planned for the maintained repository.
+- Hosted the existing v261103 archive files in this repository's [v261104 Release](https://github.com/m-july/Anthology-of-Chinese-Folk-Songs/releases/tag/v261104). The Release tag is v261104; archive filenames and metadata `dataset_version` remain v261103.
+- Updated current download links, the province archive manifest, distribution provenance, publishing instructions and repository checksums to use that Release.
+- Retained all score and metadata bytes, stable IDs, schemas, quality reports and tools. GitHub-reported SHA256 digests for all 14 uploaded assets match the existing local publication checksum manifest.
+- Preserved the original Git history and kept the current tracked tree limited to metadata, documentation and tools. Earlier score commits remain accessible; shallow cloning avoids downloading that history.
+- Kept uploaded archives and their embedded documentation as fixed packaging snapshots. Use this repository's README and `release-assets.json` for current download locations; verify each snapshot with its own checksum file.
 
 ## Distribution layout update — 2026-11-04
 

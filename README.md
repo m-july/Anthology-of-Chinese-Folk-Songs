@@ -1,18 +1,18 @@
 # Anthology of Chinese Folk Songs
 
-**Current data version: v261103.** This is the maintained repository for the latest dataset metadata, documentation and tools.
+**Current Release: v261104 · Data version: v261103.** This is the maintained repository for the latest dataset metadata, documentation and tools.
 
 This dataset contains **10,479 nonempty score records from 14 volumes** of the *Anthology of Chinese Folk Songs* (《中国民间歌曲集成》). The dataset is built with an automatic OMR pipeline, with metadata collected by human and OCR algorithms.
 
 Version **v261103** adds song-level header metadata and source-catalogue hierarchies to the score files from **v260715**. MusicXML, MIDI and debug visualization files are preserved byte for byte.
 
-The score dataset accompanies “The Renaissance of Expert Systems: Optical Recognition of Printed Chinese Jianpu Musical Scores with Lyrics” ([arXiv:2512.14758](https://arxiv.org/abs/2512.14758)). The OMR pipeline is available at [Renaissance of Expert Systems Jianpu OMR Pipeline](https://github.com/m-july/Renaissance-of-Expert-Systems-Jianpu-OMR-Pipeline). This repository maintains the latest distribution; fixed-version v261103 downloads remain in the [version repository](https://github.com/m-july/Anthology-of-Chinese-Folk-Songs-v261103).
+The score dataset accompanies “The Renaissance of Expert Systems: Optical Recognition of Printed Chinese Jianpu Musical Scores with Lyrics” ([arXiv:2512.14758](https://arxiv.org/abs/2512.14758)). The OMR pipeline is available at [Renaissance of Expert Systems Jianpu OMR Pipeline](https://github.com/m-july/Renaissance-of-Expert-Systems-Jianpu-OMR-Pipeline). This repository maintains the latest metadata, tools and Release downloads.
 
 ## Download the data
 
-This Git repository contains **metadata, documentation and tools**. Score files are distributed as **11 independent province ZIPs attached to the [v261103 Release](https://github.com/m-july/Anthology-of-Chinese-Folk-Songs-v261103/releases/tag/v261103)**. Same-province volumes are grouped together. Each ZIP can be downloaded independently; these are not multi-part archive segments.
+This Git repository contains **metadata, documentation and tools**. Score files are distributed as **11 independent province ZIPs attached to the [v261104 Release](https://github.com/m-july/Anthology-of-Chinese-Folk-Songs/releases/tag/v261104)**. Same-province volumes are grouped together. Each ZIP can be downloaded independently; these are not multi-part archive segments.
 
-The v261103 Release is already published in the version repository. Its existing download URLs are retained; archiving that repository makes it read-only while preserving the downloads. Future data releases are planned for this maintained repository.
+Release tag **v261104** distributes the unchanged **v261103** dataset. Archive filenames and metadata records therefore retain `v261103`; this is a distribution update, not a new recognition run. Current and future downloads are hosted in this repository's Releases.
 
 For a small checkout of the current files, omit the historical score blobs with a shallow clone:
 
@@ -22,28 +22,28 @@ git clone --depth 1 https://github.com/m-july/Anthology-of-Chinese-Folk-Songs.gi
 
 Earlier commits in this repository still contain the v260715 score files. A full-history clone may therefore be much larger. Existing clones can be updated normally; downloading the old scores again is unnecessary.
 
-- **Metadata only:** clone this repository, or download [ACFS-v261103-metadata.zip](https://github.com/m-july/Anthology-of-Chinese-Folk-Songs-v261103/releases/download/v261103/ACFS-v261103-metadata.zip).
+- **Metadata only:** clone this repository, or download [ACFS-v261103-metadata.zip](https://github.com/m-july/Anthology-of-Chinese-Folk-Songs/releases/download/v261104/ACFS-v261103-metadata.zip).
 - **Metadata + selected scores:** also download the province ZIPs needed below.
 - **Complete dataset:** obtain the metadata and all 11 province ZIPs, then extract them to the **same data root**. Original paths and filenames are preserved, including the descriptive Shaanxi II directory name.
-- **Download integrity:** the Release provides [SHA256SUMS](https://github.com/m-july/Anthology-of-Chinese-Folk-Songs-v261103/releases/download/v261103/SHA256SUMS) and [RELEASE_ASSETS.json](https://github.com/m-july/Anthology-of-Chinese-Folk-Songs-v261103/releases/download/v261103/RELEASE_ASSETS.json). Repository-root `SHA256SUMS` checks the repository files; the separate Release checksum file checks the downloadable archives.
+- **Download integrity:** the Release provides [SHA256SUMS](https://github.com/m-july/Anthology-of-Chinese-Folk-Songs/releases/download/v261104/SHA256SUMS) and [RELEASE_ASSETS.json](https://github.com/m-july/Anthology-of-Chinese-Folk-Songs/releases/download/v261104/RELEASE_ASSETS.json). Repository-root `SHA256SUMS` checks the repository files; the separate Release checksum file checks the downloadable archives.
 
 | Province | Included volume IDs | Records | ZIP size | Download |
 |---|---|---:|---:|---|
-| 北京 / beijing | `beijing` | 516 | 68.3 MiB | [ZIP](https://github.com/m-july/Anthology-of-Chinese-Folk-Songs-v261103/releases/download/v261103/ACFS-v261103-scores-beijing.zip) |
-| 广东 / guangdong | `guangdong` | 1,073 | 59.1 MiB | [ZIP](https://github.com/m-july/Anthology-of-Chinese-Folk-Songs-v261103/releases/download/v261103/ACFS-v261103-scores-guangdong.zip) |
-| 海南 / hainan | `hainan` | 959 | 45.9 MiB | [ZIP](https://github.com/m-july/Anthology-of-Chinese-Folk-Songs-v261103/releases/download/v261103/ACFS-v261103-scores-hainan.zip) |
-| 河北 / hebei | `hebei1`, `hebei2` | 1,200 | 81.0 MiB | [ZIP](https://github.com/m-july/Anthology-of-Chinese-Folk-Songs-v261103/releases/download/v261103/ACFS-v261103-scores-hebei.zip) |
-| 河南 / henan | `henan` | 987 | 129.6 MiB | [ZIP](https://github.com/m-july/Anthology-of-Chinese-Folk-Songs-v261103/releases/download/v261103/ACFS-v261103-scores-henan.zip) |
-| 江苏 / jiangsu | `jiangsu1`, `jiangsu2` | 1,424 | 76.0 MiB | [ZIP](https://github.com/m-july/Anthology-of-Chinese-Folk-Songs-v261103/releases/download/v261103/ACFS-v261103-scores-jiangsu.zip) |
-| 吉林 / jilin | `jilin` | 865 | 56.0 MiB | [ZIP](https://github.com/m-july/Anthology-of-Chinese-Folk-Songs-v261103/releases/download/v261103/ACFS-v261103-scores-jilin.zip) |
-| 陕西 / shaanxi | `shaanxi1`, `shaanxi2` | 1,309 | 107.0 MiB | [ZIP](https://github.com/m-july/Anthology-of-Chinese-Folk-Songs-v261103/releases/download/v261103/ACFS-v261103-scores-shaanxi.zip) |
-| 上海 / shanghai | `shanghai` | 831 | 67.5 MiB | [ZIP](https://github.com/m-july/Anthology-of-Chinese-Folk-Songs-v261103/releases/download/v261103/ACFS-v261103-scores-shanghai.zip) |
-| 四川 / sichuan | `sichuan1` | 707 | 57.2 MiB | [ZIP](https://github.com/m-july/Anthology-of-Chinese-Folk-Songs-v261103/releases/download/v261103/ACFS-v261103-scores-sichuan.zip) |
-| 天津 / tianjin | `tianjin` | 610 | 54.8 MiB | [ZIP](https://github.com/m-july/Anthology-of-Chinese-Folk-Songs-v261103/releases/download/v261103/ACFS-v261103-scores-tianjin.zip) |
+| 北京 / beijing | `beijing` | 516 | 68.3 MiB | [ZIP](https://github.com/m-july/Anthology-of-Chinese-Folk-Songs/releases/download/v261104/ACFS-v261103-scores-beijing.zip) |
+| 广东 / guangdong | `guangdong` | 1,073 | 59.1 MiB | [ZIP](https://github.com/m-july/Anthology-of-Chinese-Folk-Songs/releases/download/v261104/ACFS-v261103-scores-guangdong.zip) |
+| 海南 / hainan | `hainan` | 959 | 45.9 MiB | [ZIP](https://github.com/m-july/Anthology-of-Chinese-Folk-Songs/releases/download/v261104/ACFS-v261103-scores-hainan.zip) |
+| 河北 / hebei | `hebei1`, `hebei2` | 1,200 | 81.0 MiB | [ZIP](https://github.com/m-july/Anthology-of-Chinese-Folk-Songs/releases/download/v261104/ACFS-v261103-scores-hebei.zip) |
+| 河南 / henan | `henan` | 987 | 129.6 MiB | [ZIP](https://github.com/m-july/Anthology-of-Chinese-Folk-Songs/releases/download/v261104/ACFS-v261103-scores-henan.zip) |
+| 江苏 / jiangsu | `jiangsu1`, `jiangsu2` | 1,424 | 76.0 MiB | [ZIP](https://github.com/m-july/Anthology-of-Chinese-Folk-Songs/releases/download/v261104/ACFS-v261103-scores-jiangsu.zip) |
+| 吉林 / jilin | `jilin` | 865 | 56.0 MiB | [ZIP](https://github.com/m-july/Anthology-of-Chinese-Folk-Songs/releases/download/v261104/ACFS-v261103-scores-jilin.zip) |
+| 陕西 / shaanxi | `shaanxi1`, `shaanxi2` | 1,309 | 107.0 MiB | [ZIP](https://github.com/m-july/Anthology-of-Chinese-Folk-Songs/releases/download/v261104/ACFS-v261103-scores-shaanxi.zip) |
+| 上海 / shanghai | `shanghai` | 831 | 67.5 MiB | [ZIP](https://github.com/m-july/Anthology-of-Chinese-Folk-Songs/releases/download/v261104/ACFS-v261103-scores-shanghai.zip) |
+| 四川 / sichuan | `sichuan1` | 707 | 57.2 MiB | [ZIP](https://github.com/m-july/Anthology-of-Chinese-Folk-Songs/releases/download/v261104/ACFS-v261103-scores-sichuan.zip) |
+| 天津 / tianjin | `tianjin` | 610 | 54.8 MiB | [ZIP](https://github.com/m-july/Anthology-of-Chinese-Folk-Songs/releases/download/v261104/ACFS-v261103-scores-tianjin.zip) |
 
-**Source archives of the current main branch and the version repository's v261103 Release contain metadata and tools, not the scores.** Historical commits of this main repository still contain the old score payload. Use the explicitly attached `ACFS-v261103-scores-*.zip` files for MusicXML, MIDI and PNG assets. No original book scans are included.
+**GitHub's automatic source archives for the current main branch and the v261104 Release contain metadata and tools, not the scores.** Historical commits of this main repository still contain the old score payload. Use the explicitly attached `ACFS-v261103-scores-*.zip` files for MusicXML, MIDI and PNG assets. No original book scans are included.
 
-The fixed v261103 metadata ZIP preserves its publication snapshot. Metadata records are unchanged here, but maintenance documentation, distribution provenance and repository checksums can differ. Choose either a clone of this repository or the metadata ZIP as your metadata root; validate it with its own `SHA256SUMS`. Do not overlay the frozen metadata ZIP onto a newer checkout or overwrite its checksum file with the Release attachment checksum file.
+The fixed v261103 metadata ZIP and uploaded manifest preserve their original packaging snapshot. For current download URLs, use the table above or [release-assets.json](release-assets.json). Metadata records are unchanged here, but maintenance documentation, distribution provenance and repository checksums can differ. Choose either a clone of this repository or the metadata ZIP as your metadata root; validate it with its own `SHA256SUMS`. Do not overlay the frozen metadata ZIP onto a newer checkout or overwrite its checksum file with the Release attachment checksum file.
 
 ## What is included
 
@@ -156,7 +156,8 @@ In this repo, `README.md` and other description texts are drafted by GPT-6 Astra
 
 ## Versions
 
-- **v261103** (2026-11-03): song-level header metadata, complete source-catalogue hierarchies, separate machine/curated views and validation artifacts; v260715 score assets retained.
+- **v261104** (2026-11-04): [Release](https://github.com/m-july/Anthology-of-Chinese-Folk-Songs/releases/tag/v261104); unchanged v261103 data, with downloads hosted in this maintained repository.
+- **v261103** (2026-11-03): song-level header metadata, complete source-catalogue hierarchies, separate machine/curated views and validation artifacts; v260715 score assets retained. [Historical version repository](https://github.com/m-july/Anthology-of-Chinese-Folk-Songs-v261103).
 - **v260715**: 10,479 nonempty scores from 14 volumes; [preserved main-repository snapshot](https://github.com/m-july/Anthology-of-Chinese-Folk-Songs/tree/9de9bbe30130a1373bee7ba64e357476320d7ece).
 - **v251218**: 8,654 songs from 11 volumes, including four melody-only volumes.
 - **v251103** (2025-11-03, CSMT2025): [version repository](https://github.com/m-july/Anthology-of-Chinese-Folk-Songs-v251103).
