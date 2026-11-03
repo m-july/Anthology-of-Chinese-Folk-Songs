@@ -1,0 +1,16 @@
+# New score payloads belong to GitHub Releases; legacy commits retain old scores.
+/lyrics-included/
+/downloads/
+/release-assets/
+/upload/
+*.zip
+*.zip.building
+*.7z
+*.rar
+*.tar
+*.tar.gz
+*.extracting
+__pycache__/
+*.py[cod]
+.pytest_cache/
+/verification-report*.json

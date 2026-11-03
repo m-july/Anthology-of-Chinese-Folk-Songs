@@ -1,0 +1,31 @@
+{
+  "schema": "folkmeta-distribution-provenance/1",
+  "dataset_version": "v261103",
+  "layout_revision": "maintained-main-external-v261103-release-20261104",
+  "prepared_date": "2026-11-04",
+  "distribution": "Maintained main repository: metadata and tools; existing v261103 version-repository Release: fixed metadata snapshot and province score archives",
+  "metadata_provenance_path": "metadata/provenance.json",
+  "metadata_provenance_sha256": "3303008ce510f9f0e9edc461d03e52e452c16278d385a3b14c6ae7a2fd66ca5c",
+  "asset_inventory_sha256": "1bb34b5d10f747d11c8d41c212c68239a87be5326252ce53b8ae7018719af2b9",
+  "score_archives_manifest": "release-assets.json",
+  "score_archives_manifest_sha256": "c20bf8f7d8a1e91d6e77d52a1a60d632cad7f8691a5c0d120e9096b714d4cac6",
+  "source_complete_archive_sha256": "cf44263a346dcca2d7ed5a3d8f997cc4a31ad4fb9f4bb117f563f38bd99ff859",
+  "all_score_assets_and_metadata_json_jsonl_bytes_unchanged": true,
+  "repository_root_checksums": "SHA256SUMS",
+  "release_archive_checksums_url": "https://github.com/m-july/Anthology-of-Chinese-Folk-Songs-v261103/releases/download/v261103/SHA256SUMS",
+  "original_scans_included": false,
+  "maintained_repository": "https://github.com/m-july/Anthology-of-Chinese-Folk-Songs",
+  "release_repository": "https://github.com/m-july/Anthology-of-Chinese-Folk-Songs-v261103",
+  "release_url": "https://github.com/m-july/Anthology-of-Chinese-Folk-Songs-v261103/releases/tag/v261103",
+  "repository_transition": {
+    "prepared_date": "2026-11-04",
+    "previous_main_commit": "9de9bbe30130a1373bee7ba64e357476320d7ece",
+    "metadata_source_repository": "https://github.com/m-july/Anthology-of-Chinese-Folk-Songs-v261103",
+    "metadata_source_commit": "a0e674aba852aef088fdcc85f3e30ef777ce0b07",
+    "main_history_retained": true,
+    "metadata_and_tools_bytes_unchanged": true,
+    "release_manifest_bytes_unchanged": true,
+    "release_attachments_rebuilt": false,
+    "current_documentation_may_differ_from_frozen_metadata_zip": true
+  }
+}

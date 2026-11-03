@@ -1,0 +1,589 @@
+{
+  "schema": "folkmeta-public-visual-release-audit/1",
+  "checked_at": "2026-11-03T15:22:15.375403+00:00",
+  "run_id": "v4_52e89bf89470a9bf",
+  "sample_sha256": "7359fb7ed71761e5207c25d3a13859e62c9e2799502e942667a4e42436a8c342",
+  "records_checked": 14,
+  "fields_checked": 84,
+  "matching_fields_ignoring_whitespace": 80,
+  "records_all_six_match": 12,
+  "differences": 4,
+  "scope": "Post-run agent visual sanity check of 14 unseen-to-human-GT records, 8 stratified random plus 6 risk-enriched examples. Predictions were visible during comparison. Not blind or human GT; not an independent full-library accuracy estimate. Frozen predictions and human annotations remain unchanged.",
+  "reference_kind": "agent_visual_release_audit",
+  "human_verified": false,
+  "sample_strategy": {
+    "seed": 261103,
+    "one_per_volume": true,
+    "random_within_volume": 8,
+    "difficulty_enriched": 6,
+    "excluded_human_reference_records": 118,
+    "frozen_before_viewing": true,
+    "predictions_visible_during_comparison": true,
+    "selection_sha256": "7359fb7ed71761e5207c25d3a13859e62c9e2799502e942667a4e42436a8c342"
+  },
+  "records": [
+    {
+      "id": "beijing:285",
+      "selection_reason": "seeded_uniform_within_volume",
+      "reference_fields": {
+        "locality": "门头沟区",
+        "subtitle": "",
+        "tonic": "1=B",
+        "meter": "2/4",
+        "tempo_text": "中速",
+        "metronome": ""
+      },
+      "matches_ignoring_whitespace": {
+        "locality": true,
+        "subtitle": true,
+        "tonic": true,
+        "meter": true,
+        "tempo_text": true,
+        "metronome": true
+      },
+      "all_six_header_fields_match": true,
+      "model_risk_flags": [
+        "locality_review"
+      ],
+      "crop_sha256": "e95ad29b267c637c44ee7f9d60df4d72f3bf0c208e63e4b71a69e393bd19fb26",
+      "note": "六个头部字段与可见裁片一致；本轮不重新审核目录。",
+      "reference_kind": "agent_visual_release_audit",
+      "human_verified": false,
+      "model_prediction": {
+        "locality": "门头沟区",
+        "subtitle": "",
+        "tonic": "1=B",
+        "meter": "2/4",
+        "tempo_text": "中速",
+        "metronome": ""
+      },
+      "suggested_corrections": []
+    },
+    {
+      "id": "guangdong:314",
+      "selection_reason": "seeded_uniform_within_volume",
+      "reference_fields": {
+        "locality": "梅县",
+        "subtitle": "松口山歌",
+        "tonic": "1=D",
+        "meter": "3/4",
+        "tempo_text": "中速",
+        "metronome": ""
+      },
+      "matches_ignoring_whitespace": {
+        "locality": true,
+        "subtitle": true,
+        "tonic": true,
+        "meter": true,
+        "tempo_text": true,
+        "metronome": true
+      },
+      "all_six_header_fields_match": true,
+      "model_risk_flags": [],
+      "crop_sha256": "0ff259f58a9902824fd161ce4ff0abad80034edcc58e5842ccde1e994b54753d",
+      "note": "首行有后续 2/4、3/4 变拍；初始拍号 3/4 预测正确。",
+      "reference_kind": "agent_visual_release_audit",
+      "human_verified": false,
+      "model_prediction": {
+        "locality": "梅县",
+        "subtitle": "松口山歌",
+        "tonic": "1=D",
+        "meter": "3/4",
+        "tempo_text": "中速",
+        "metronome": ""
+      },
+      "suggested_corrections": []
+    },
+    {
+      "id": "hainan:778",
+      "selection_reason": "difficult_fallback_risk_flag",
+      "reference_fields": {
+        "locality": "琼中黎族苗族自治县",
+        "subtitle": "",
+        "tonic": "1=C",
+        "meter": "3/4",
+        "tempo_text": "中速",
+        "metronome": ""
+      },
+      "matches_ignoring_whitespace": {
+        "locality": true,
+        "subtitle": true,
+        "tonic": true,
+        "meter": true,
+        "tempo_text": true,
+        "metronome": true
+      },
+      "all_six_header_fields_match": true,
+      "model_risk_flags": [
+        "first_score_band_not_detected",
+        "page_bottom_check_header_continuation"
+      ],
+      "crop_sha256": "2f8d20b61be6d76636e3918adb8a9afb80f445c1453a945e0b86803092847562",
+      "note": "页底曲头样本；头部和首行可见，尽管有 first_score_band_not_detected 风险仍匹配。",
+      "reference_kind": "agent_visual_release_audit",
+      "human_verified": false,
+      "model_prediction": {
+        "locality": "琼中黎族苗族自治县",
+        "subtitle": "",
+        "tonic": "1=C",
+        "meter": "3/4",
+        "tempo_text": "中速",
+        "metronome": ""
+      },
+      "suggested_corrections": []
+    },
+    {
+      "id": "hebei1:125",
+      "selection_reason": "seeded_uniform_within_volume",
+      "reference_fields": {
+        "locality": "保定市",
+        "subtitle": "硪号",
+        "tonic": "1=A",
+        "meter": "2/4",
+        "tempo_text": "中速",
+        "metronome": ""
+      },
+      "matches_ignoring_whitespace": {
+        "locality": false,
+        "subtitle": false,
+        "tonic": true,
+        "meter": true,
+        "tempo_text": true,
+        "metronome": true
+      },
+      "all_six_header_fields_match": false,
+      "model_risk_flags": [
+        "locality_review",
+        "subtitle_review"
+      ],
+      "crop_sha256": "229af0ec5db049abd45664322c3d66f4314c4438a3462f050e6c0d1759acdafe",
+      "note": "地域应为保定市；硪号的硪已查看原裁片局部放大，模型误作碱。两字段已有风险提示。",
+      "reference_kind": "agent_visual_release_audit",
+      "human_verified": false,
+      "model_prediction": {
+        "locality": "花",
+        "subtitle": "碱号",
+        "tonic": "1=A",
+        "meter": "2/4",
+        "tempo_text": "中速",
+        "metronome": ""
+      },
+      "suggested_corrections": [
+        {
+          "field": "locality",
+          "prediction": "花",
+          "suggested_value": "保定市",
+          "source": "agent_visual_acceptance_v261103",
+          "review_status": "agent_suggestion_pending_human",
+          "human_verified": false,
+          "applied_to_frozen_prediction": false,
+          "applied_to_human_gt": false,
+          "reason": "地域应为保定市；硪号的硪已查看原裁片局部放大，模型误作碱。两字段已有风险提示。",
+          "crop_sha256": "229af0ec5db049abd45664322c3d66f4314c4438a3462f050e6c0d1759acdafe"
+        },
+        {
+          "field": "subtitle",
+          "prediction": "碱号",
+          "suggested_value": "硪号",
+          "source": "agent_visual_acceptance_v261103",
+          "review_status": "agent_suggestion_pending_human",
+          "human_verified": false,
+          "applied_to_frozen_prediction": false,
+          "applied_to_human_gt": false,
+          "reason": "地域应为保定市；硪号的硪已查看原裁片局部放大，模型误作碱。两字段已有风险提示。",
+          "crop_sha256": "229af0ec5db049abd45664322c3d66f4314c4438a3462f050e6c0d1759acdafe"
+        }
+      ]
+    },
+    {
+      "id": "hebei2:601",
+      "selection_reason": "difficult_fallback_risk_flag",
+      "reference_fields": {
+        "locality": "迁安县",
+        "subtitle": "",
+        "tonic": "1=F",
+        "meter": "2/4",
+        "tempo_text": "中速稍快",
+        "metronome": ""
+      },
+      "matches_ignoring_whitespace": {
+        "locality": true,
+        "subtitle": true,
+        "tonic": true,
+        "meter": true,
+        "tempo_text": true,
+        "metronome": true
+      },
+      "all_six_header_fields_match": true,
+      "model_risk_flags": [
+        "catalogue_identity_review"
+      ],
+      "crop_sha256": "ac3b33966b024ed99975379a0b2094d6cce22ddebe70aeda3cab546f23ef4bc3",
+      "note": "六个头部字段与可见裁片一致；本轮不重新审核目录。",
+      "reference_kind": "agent_visual_release_audit",
+      "human_verified": false,
+      "model_prediction": {
+        "locality": "迁安县",
+        "subtitle": "",
+        "tonic": "1=F",
+        "meter": "2/4",
+        "tempo_text": "中速稍快",
+        "metronome": ""
+      },
+      "suggested_corrections": []
+    },
+    {
+      "id": "henan:185",
+      "selection_reason": "difficult_free_meter",
+      "reference_fields": {
+        "locality": "新县",
+        "subtitle": "薅秧歌调",
+        "tonic": "1=♭E",
+        "meter": "散板",
+        "tempo_text": "自由地 开阔优美",
+        "metronome": "quarter=66"
+      },
+      "matches_ignoring_whitespace": {
+        "locality": true,
+        "subtitle": true,
+        "tonic": true,
+        "meter": true,
+        "tempo_text": true,
+        "metronome": true
+      },
+      "all_six_header_fields_match": true,
+      "model_risk_flags": [
+        "subtitle_review"
+      ],
+      "crop_sha256": "ba5642422bb458cd248ceb7993960d08c093c8ca43ea4ebd70ea6aebbf761e5c",
+      "note": "散板、降E、quarter=66 均可辨；速度文字的分隔空白不作实质差异。",
+      "reference_kind": "agent_visual_release_audit",
+      "human_verified": false,
+      "model_prediction": {
+        "locality": "新县",
+        "subtitle": "薅秧歌调",
+        "tonic": "1=♭E",
+        "meter": "散板",
+        "tempo_text": "自由地开阔优美",
+        "metronome": "quarter=66"
+      },
+      "suggested_corrections": []
+    },
+    {
+      "id": "jiangsu1:566",
+      "selection_reason": "difficult_accidental",
+      "reference_fields": {
+        "locality": "无锡市",
+        "subtitle": "私情山歌",
+        "tonic": "1=♭B",
+        "meter": "2/4",
+        "tempo_text": "中速",
+        "metronome": ""
+      },
+      "matches_ignoring_whitespace": {
+        "locality": true,
+        "subtitle": true,
+        "tonic": true,
+        "meter": true,
+        "tempo_text": true,
+        "metronome": true
+      },
+      "all_six_header_fields_match": true,
+      "model_risk_flags": [
+        "approximate_title_anchor",
+        "title_bbox_unavailable",
+        "top_context_may_contain_previous_song"
+      ],
+      "crop_sha256": "7cf7b070445224ac8e6873367b48de29f749ce2727e5cfdf4298887f3cfd3a77",
+      "note": "无手工标题框样本；降B和初始2/4正确，首行后续变拍不覆盖初始拍号。",
+      "reference_kind": "agent_visual_release_audit",
+      "human_verified": false,
+      "model_prediction": {
+        "locality": "无锡市",
+        "subtitle": "私情山歌",
+        "tonic": "1=♭B",
+        "meter": "2/4",
+        "tempo_text": "中速",
+        "metronome": ""
+      },
+      "suggested_corrections": []
+    },
+    {
+      "id": "jiangsu2:1291",
+      "selection_reason": "seeded_uniform_within_volume",
+      "reference_fields": {
+        "locality": "通州市",
+        "subtitle": "散花调",
+        "tonic": "1=C",
+        "meter": "2/4",
+        "tempo_text": "中速",
+        "metronome": ""
+      },
+      "matches_ignoring_whitespace": {
+        "locality": true,
+        "subtitle": true,
+        "tonic": true,
+        "meter": true,
+        "tempo_text": true,
+        "metronome": true
+      },
+      "all_six_header_fields_match": true,
+      "model_risk_flags": [
+        "approximate_title_anchor",
+        "title_bbox_unavailable",
+        "top_context_may_contain_previous_song"
+      ],
+      "crop_sha256": "20d396f7aa3aef1d19c3bb4efbf7beeb25d63f47755d8eb711c47088f06747ec",
+      "note": "无手工标题框样本；散花调后的星号注释符已正确去掉。",
+      "reference_kind": "agent_visual_release_audit",
+      "human_verified": false,
+      "model_prediction": {
+        "locality": "通州市",
+        "subtitle": "散花调",
+        "tonic": "1=C",
+        "meter": "2/4",
+        "tempo_text": "中速",
+        "metronome": ""
+      },
+      "suggested_corrections": []
+    },
+    {
+      "id": "jilin:345",
+      "selection_reason": "difficult_free_meter",
+      "reference_fields": {
+        "locality": "汪清县",
+        "subtitle": "",
+        "tonic": "1=G",
+        "meter": "散板",
+        "tempo_text": "中中莫里长短",
+        "metronome": "quarter.=60"
+      },
+      "matches_ignoring_whitespace": {
+        "locality": true,
+        "subtitle": true,
+        "tonic": true,
+        "meter": true,
+        "tempo_text": true,
+        "metronome": true
+      },
+      "all_six_header_fields_match": true,
+      "model_risk_flags": [],
+      "crop_sha256": "b04c86d9bd16c748133b319aa0e3fe5b3cd33e6df12c07f051141278006f3968",
+      "note": "散板、附点四分音符=60、中中莫里长短均可辨。",
+      "reference_kind": "agent_visual_release_audit",
+      "human_verified": false,
+      "model_prediction": {
+        "locality": "汪清县",
+        "subtitle": "",
+        "tonic": "1=G",
+        "meter": "散板",
+        "tempo_text": "中中莫里长短",
+        "metronome": "quarter.=60"
+      },
+      "suggested_corrections": []
+    },
+    {
+      "id": "shaanxi1:158",
+      "selection_reason": "seeded_uniform_within_volume",
+      "reference_fields": {
+        "locality": "府谷县",
+        "subtitle": "山曲",
+        "tonic": "1=G",
+        "meter": "2/4",
+        "tempo_text": "中速稍慢 悲切地",
+        "metronome": ""
+      },
+      "matches_ignoring_whitespace": {
+        "locality": true,
+        "subtitle": false,
+        "tonic": true,
+        "meter": true,
+        "tempo_text": false,
+        "metronome": true
+      },
+      "all_six_header_fields_match": false,
+      "model_risk_flags": [],
+      "crop_sha256": "2284c166e625fa4632c72cd21b18956c86384d147842cb10a3d096dfa380a590",
+      "note": "完整裁片清晰显示山曲和悲切地；模型均遗漏，原风险列表为空，不能只依赖已有风险列表判断正确。",
+      "reference_kind": "agent_visual_release_audit",
+      "human_verified": false,
+      "model_prediction": {
+        "locality": "府谷县",
+        "subtitle": "",
+        "tonic": "1=G",
+        "meter": "2/4",
+        "tempo_text": "中速稍慢",
+        "metronome": ""
+      },
+      "suggested_corrections": [
+        {
+          "field": "subtitle",
+          "prediction": "",
+          "suggested_value": "山曲",
+          "source": "agent_visual_acceptance_v261103",
+          "review_status": "agent_suggestion_pending_human",
+          "human_verified": false,
+          "applied_to_frozen_prediction": false,
+          "applied_to_human_gt": false,
+          "reason": "完整裁片清晰显示山曲和悲切地；模型均遗漏，原风险列表为空，不能只依赖已有风险列表判断正确。",
+          "crop_sha256": "2284c166e625fa4632c72cd21b18956c86384d147842cb10a3d096dfa380a590"
+        },
+        {
+          "field": "tempo_text",
+          "prediction": "中速稍慢",
+          "suggested_value": "中速稍慢 悲切地",
+          "source": "agent_visual_acceptance_v261103",
+          "review_status": "agent_suggestion_pending_human",
+          "human_verified": false,
+          "applied_to_frozen_prediction": false,
+          "applied_to_human_gt": false,
+          "reason": "完整裁片清晰显示山曲和悲切地；模型均遗漏，原风险列表为空，不能只依赖已有风险列表判断正确。",
+          "crop_sha256": "2284c166e625fa4632c72cd21b18956c86384d147842cb10a3d096dfa380a590"
+        }
+      ]
+    },
+    {
+      "id": "shaanxi2:1085",
+      "selection_reason": "difficult_accidental",
+      "reference_fields": {
+        "locality": "紫阳县",
+        "subtitle": "山歌调子",
+        "tonic": "1=♭D",
+        "meter": "2/4",
+        "tempo_text": "中速稍快",
+        "metronome": ""
+      },
+      "matches_ignoring_whitespace": {
+        "locality": true,
+        "subtitle": true,
+        "tonic": true,
+        "meter": true,
+        "tempo_text": true,
+        "metronome": true
+      },
+      "all_six_header_fields_match": true,
+      "model_risk_flags": [],
+      "crop_sha256": "88bf788a7a341b00912830081ddb7724efd48614c52e859798aeea4d6392fa23",
+      "note": "六个头部字段与可见裁片一致；本轮不重新审核目录。",
+      "reference_kind": "agent_visual_release_audit",
+      "human_verified": false,
+      "model_prediction": {
+        "locality": "紫阳县",
+        "subtitle": "山歌调子",
+        "tonic": "1=♭D",
+        "meter": "2/4",
+        "tempo_text": "中速稍快",
+        "metronome": ""
+      },
+      "suggested_corrections": []
+    },
+    {
+      "id": "shanghai:710",
+      "selection_reason": "seeded_uniform_within_volume",
+      "reference_fields": {
+        "locality": "奉贤县",
+        "subtitle": "",
+        "tonic": "1=F",
+        "meter": "散板",
+        "tempo_text": "中速",
+        "metronome": "quarter=76"
+      },
+      "matches_ignoring_whitespace": {
+        "locality": true,
+        "subtitle": true,
+        "tonic": true,
+        "meter": true,
+        "tempo_text": true,
+        "metronome": true
+      },
+      "all_six_header_fields_match": true,
+      "model_risk_flags": [
+        "locality_review"
+      ],
+      "crop_sha256": "1c880ea817c761542159a9442009766cbe382166aa03476801d8cc7073844173",
+      "note": "散板符号和 quarter=76 正确；地域虽带 review 提示但识别正确。",
+      "reference_kind": "agent_visual_release_audit",
+      "human_verified": false,
+      "model_prediction": {
+        "locality": "奉贤县",
+        "subtitle": "",
+        "tonic": "1=F",
+        "meter": "散板",
+        "tempo_text": "中速",
+        "metronome": "quarter=76"
+      },
+      "suggested_corrections": []
+    },
+    {
+      "id": "sichuan1:240",
+      "selection_reason": "seeded_uniform_within_volume",
+      "reference_fields": {
+        "locality": "旺苍县",
+        "subtitle": "",
+        "tonic": "1=♯F",
+        "meter": "6/8",
+        "tempo_text": "快速",
+        "metronome": ""
+      },
+      "matches_ignoring_whitespace": {
+        "locality": true,
+        "subtitle": true,
+        "tonic": true,
+        "meter": true,
+        "tempo_text": true,
+        "metronome": true
+      },
+      "all_six_header_fields_match": true,
+      "model_risk_flags": [],
+      "crop_sha256": "2d1617da29992253d0aeb0d8225f7c61ad91ee6cb4fadfae2b77a0b8a087d318",
+      "note": "升F、6/8和快速清晰，甲是演唱分工标记，未纳入速度词。",
+      "reference_kind": "agent_visual_release_audit",
+      "human_verified": false,
+      "model_prediction": {
+        "locality": "旺苍县",
+        "subtitle": "",
+        "tonic": "1=♯F",
+        "meter": "6/8",
+        "tempo_text": "快速",
+        "metronome": ""
+      },
+      "suggested_corrections": []
+    },
+    {
+      "id": "tianjin:277",
+      "selection_reason": "seeded_uniform_within_volume",
+      "reference_fields": {
+        "locality": "北辰区",
+        "subtitle": "",
+        "tonic": "1=E",
+        "meter": "2/4",
+        "tempo_text": "中速",
+        "metronome": ""
+      },
+      "matches_ignoring_whitespace": {
+        "locality": true,
+        "subtitle": true,
+        "tonic": true,
+        "meter": true,
+        "tempo_text": true,
+        "metronome": true
+      },
+      "all_six_header_fields_match": true,
+      "model_risk_flags": [],
+      "crop_sha256": "2332f48fd6971a97495547d8073b748389440e1118655032ab08bf0e88dc4643",
+      "note": "六个头部字段与可见裁片一致；本轮不重新审核目录。",
+      "reference_kind": "agent_visual_release_audit",
+      "human_verified": false,
+      "model_prediction": {
+        "locality": "北辰区",
+        "subtitle": "",
+        "tonic": "1=E",
+        "meter": "2/4",
+        "tempo_text": "中速",
+        "metronome": ""
+      },
+      "suggested_corrections": []
+    }
+  ],
+  "correction_policy": "Suggestions are separate from model and curated metadata; no changes to frozen predictions, human labels, or curation. Review by record ID before adopting suggestions."
+}

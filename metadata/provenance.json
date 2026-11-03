@@ -1,0 +1,50 @@
+{
+  "schema": "folkmeta-release-provenance/1",
+  "dataset_version": "v261103",
+  "score_source_version": "v260715",
+  "run_id": "v4_52e89bf89470a9bf",
+  "curation_key": "curation_0cca83bed6f5289c",
+  "inference_completed_at": "2026-11-03T15:03:56.141336+00:00",
+  "aggregation_completed_at": "2026-11-03T15:04:09.345414+00:00",
+  "original_manifest_sha256": "cb78aff2275f6fb7486a3a69ccfa2203d5698f954232754e570b81986af71f94",
+  "original_aggregate_sha256": {
+    "model": "e2e36425201a6c8743668097e1cbfa3e5f063e39252ce77cf0c1ff7963662f24",
+    "curated": "7d397bfab557106a6957a1a0d7da9daeb52298610c0668a8fdf15e645c50207e"
+  },
+  "catalogue_build_id": "catalog_v4_cf0e3ab0f24d8fb7",
+  "catalogue_source_sha256": {
+    "catalog.json": "9265a4f752cf6058bd738d8669505f519fc88f46106c2660b08690ad81c01d92",
+    "summary.json": "51f0f1c7e308fded8cf429a2eb483af63e332c36a174f379c60b22c3838a5beb",
+    "song_catalogue.jsonl": "028e6830eea045e7e44a252c44048675b99feca3fc579df20575a5bc416c3a4e",
+    "browser_records.json": "0b3aeb7631c3c9d323dc80a8733fe193de73f2f0ab438b062c5d3ad20b1b7e1a",
+    "category_intervals.jsonl": "828ef8619418c0cc6183628f2cd2db5519275b3e1969c4b457fcd97702ec0160",
+    "diagnostics.json": "a66c614eb8fa27d577e87b7354e54bc9dc7687f538ec39ba23f90c94c1372407"
+  },
+  "gt_artifacts": [
+    {
+      "sha256": "a298f6f2e15bd07625137b57813d7b0cd6c2710a1c07dda52bcd6884e8c17141",
+      "records": 84
+    },
+    {
+      "sha256": "35afb8689f5f4914877a96915027016168b02c4bedf851b616c4cd8ad30ae34b",
+      "records": 34
+    }
+  ],
+  "human_records": 118,
+  "human_labels_read_during_inference": false,
+  "exporter_sha256": "69d843459d83d1b989b64641b05babd615c16d635636e8b1c12632a5dd273b21",
+  "musicxml_midi_visualization_bytes_unchanged": true,
+  "integrity_report_sha256": "5dd076c643ac7b446600acbfd935b6c1150cb18a1a7c288540348f943f419e80",
+  "score_asset_report_sha256": "403fcd0039d827191ff6ef29ba88337dbe767ad1efc26c2b7f3196fde097d961",
+  "record_risk_flags_sha256": "c8af6afa969f258721f643c0d0903964e4fc81e79f19e12263addd22006f416f",
+  "original_scans_included": false,
+  "machine_candidates_and_human_labels_separate": true,
+  "transforms": [
+    "absolute file paths removed; score paths relative to repository root",
+    "blank candidate strings represented as null; explicit human absence preserved",
+    "per-token OCR evidence omitted; decision diagnostics and prediction SHA retained",
+    "existing curated values and full catalogue semantics retained without re-inference"
+  ],
+  "visual_audit_source_sha256": "30497e69717cd116d723c5ca22f70cddf81f7940b4195ffe957c27d1ae8acec2",
+  "visual_audit_applied_to_predictions": false
+}

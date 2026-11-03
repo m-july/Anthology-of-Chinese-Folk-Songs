@@ -1,0 +1,813 @@
+{
+  "schema": "folkmeta-release-quality/1",
+  "run_id": "v4_52e89bf89470a9bf",
+  "curation_key": "curation_0cca83bed6f5289c",
+  "records": 10481,
+  "nonempty_scores": 10479,
+  "empty_ids": [
+    "tianjin:582",
+    "tianjin:584"
+  ],
+  "human_reference_records": 118,
+  "by_volume": {
+    "beijing": {
+      "records": 516,
+      "nonempty_scores": 516,
+      "model_nonempty_fields": {
+        "locality": 516,
+        "subtitle": 149,
+        "tonic": 515,
+        "meter": 505,
+        "tempo_text": 481,
+        "metronome": 0,
+        "category": 516,
+        "ethnicity": 0,
+        "cultural_region": 0
+      },
+      "curated_nonempty_fields": {
+        "locality": 516,
+        "subtitle": 149,
+        "tonic": 515,
+        "meter": 505,
+        "tempo_text": 481,
+        "metronome": 0,
+        "category": 516,
+        "ethnicity": 0,
+        "cultural_region": 0
+      },
+      "model_free_meter": 108,
+      "curated_free_meter": 108,
+      "human_annotation_records": 8,
+      "human_value_masks": {
+        "locality": 8,
+        "subtitle": 5,
+        "tonic": 8,
+        "meter": 7,
+        "tempo_text": 8,
+        "metronome": 0,
+        "category": 7,
+        "ethnicity": 0,
+        "cultural_region": 0
+      },
+      "catalogue_flags": {
+        "source_genre_unset": 0,
+        "identity_review_required": 18,
+        "semantic_unresolved": 0
+      }
+    },
+    "guangdong": {
+      "records": 1073,
+      "nonempty_scores": 1073,
+      "model_nonempty_fields": {
+        "locality": 1073,
+        "subtitle": 525,
+        "tonic": 1071,
+        "meter": 1039,
+        "tempo_text": 1030,
+        "metronome": 0,
+        "category": 1019,
+        "ethnicity": 1073,
+        "cultural_region": 942
+      },
+      "curated_nonempty_fields": {
+        "locality": 1073,
+        "subtitle": 525,
+        "tonic": 1071,
+        "meter": 1039,
+        "tempo_text": 1030,
+        "metronome": 0,
+        "category": 1019,
+        "ethnicity": 1073,
+        "cultural_region": 942
+      },
+      "model_free_meter": 91,
+      "curated_free_meter": 91,
+      "human_annotation_records": 9,
+      "human_value_masks": {
+        "locality": 9,
+        "subtitle": 9,
+        "tonic": 9,
+        "meter": 9,
+        "tempo_text": 9,
+        "metronome": 0,
+        "category": 6,
+        "ethnicity": 6,
+        "cultural_region": 6
+      },
+      "catalogue_flags": {
+        "source_genre_unset": 54,
+        "identity_review_required": 70,
+        "semantic_unresolved": 0
+      }
+    },
+    "hainan": {
+      "records": 959,
+      "nonempty_scores": 959,
+      "model_nonempty_fields": {
+        "locality": 955,
+        "subtitle": 273,
+        "tonic": 954,
+        "meter": 952,
+        "tempo_text": 906,
+        "metronome": 0,
+        "category": 954,
+        "ethnicity": 959,
+        "cultural_region": 0
+      },
+      "curated_nonempty_fields": {
+        "locality": 955,
+        "subtitle": 273,
+        "tonic": 954,
+        "meter": 952,
+        "tempo_text": 906,
+        "metronome": 0,
+        "category": 954,
+        "ethnicity": 959,
+        "cultural_region": 0
+      },
+      "model_free_meter": 61,
+      "curated_free_meter": 61,
+      "human_annotation_records": 7,
+      "human_value_masks": {
+        "locality": 7,
+        "subtitle": 6,
+        "tonic": 7,
+        "meter": 7,
+        "tempo_text": 6,
+        "metronome": 0,
+        "category": 6,
+        "ethnicity": 6,
+        "cultural_region": 0
+      },
+      "catalogue_flags": {
+        "source_genre_unset": 5,
+        "identity_review_required": 59,
+        "semantic_unresolved": 0
+      }
+    },
+    "hebei1": {
+      "records": 513,
+      "nonempty_scores": 513,
+      "model_nonempty_fields": {
+        "locality": 513,
+        "subtitle": 259,
+        "tonic": 512,
+        "meter": 506,
+        "tempo_text": 485,
+        "metronome": 0,
+        "category": 513,
+        "ethnicity": 513,
+        "cultural_region": 0
+      },
+      "curated_nonempty_fields": {
+        "locality": 513,
+        "subtitle": 259,
+        "tonic": 512,
+        "meter": 506,
+        "tempo_text": 485,
+        "metronome": 0,
+        "category": 513,
+        "ethnicity": 513,
+        "cultural_region": 0
+      },
+      "model_free_meter": 18,
+      "curated_free_meter": 18,
+      "human_annotation_records": 8,
+      "human_value_masks": {
+        "locality": 8,
+        "subtitle": 6,
+        "tonic": 8,
+        "meter": 8,
+        "tempo_text": 8,
+        "metronome": 0,
+        "category": 5,
+        "ethnicity": 5,
+        "cultural_region": 0
+      },
+      "catalogue_flags": {
+        "source_genre_unset": 0,
+        "identity_review_required": 17,
+        "semantic_unresolved": 0
+      }
+    },
+    "hebei2": {
+      "records": 687,
+      "nonempty_scores": 687,
+      "model_nonempty_fields": {
+        "locality": 687,
+        "subtitle": 55,
+        "tonic": 679,
+        "meter": 684,
+        "tempo_text": 668,
+        "metronome": 1,
+        "category": 659,
+        "ethnicity": 687,
+        "cultural_region": 0
+      },
+      "curated_nonempty_fields": {
+        "locality": 687,
+        "subtitle": 55,
+        "tonic": 679,
+        "meter": 684,
+        "tempo_text": 668,
+        "metronome": 1,
+        "category": 659,
+        "ethnicity": 687,
+        "cultural_region": 0
+      },
+      "model_free_meter": 7,
+      "curated_free_meter": 7,
+      "human_annotation_records": 10,
+      "human_value_masks": {
+        "locality": 10,
+        "subtitle": 0,
+        "tonic": 10,
+        "meter": 10,
+        "tempo_text": 10,
+        "metronome": 0,
+        "category": 6,
+        "ethnicity": 7,
+        "cultural_region": 0
+      },
+      "catalogue_flags": {
+        "source_genre_unset": 28,
+        "identity_review_required": 37,
+        "semantic_unresolved": 0
+      }
+    },
+    "henan": {
+      "records": 987,
+      "nonempty_scores": 987,
+      "model_nonempty_fields": {
+        "locality": 987,
+        "subtitle": 313,
+        "tonic": 984,
+        "meter": 974,
+        "tempo_text": 46,
+        "metronome": 958,
+        "category": 987,
+        "ethnicity": 0,
+        "cultural_region": 0
+      },
+      "curated_nonempty_fields": {
+        "locality": 987,
+        "subtitle": 313,
+        "tonic": 984,
+        "meter": 974,
+        "tempo_text": 46,
+        "metronome": 958,
+        "category": 987,
+        "ethnicity": 0,
+        "cultural_region": 0
+      },
+      "model_free_meter": 39,
+      "curated_free_meter": 39,
+      "human_annotation_records": 7,
+      "human_value_masks": {
+        "locality": 7,
+        "subtitle": 3,
+        "tonic": 7,
+        "meter": 7,
+        "tempo_text": 2,
+        "metronome": 7,
+        "category": 5,
+        "ethnicity": 0,
+        "cultural_region": 0
+      },
+      "catalogue_flags": {
+        "source_genre_unset": 0,
+        "identity_review_required": 27,
+        "semantic_unresolved": 0
+      }
+    },
+    "jiangsu1": {
+      "records": 788,
+      "nonempty_scores": 788,
+      "model_nonempty_fields": {
+        "locality": 782,
+        "subtitle": 518,
+        "tonic": 783,
+        "meter": 757,
+        "tempo_text": 772,
+        "metronome": 0,
+        "category": 788,
+        "ethnicity": 0,
+        "cultural_region": 0
+      },
+      "curated_nonempty_fields": {
+        "locality": 782,
+        "subtitle": 518,
+        "tonic": 783,
+        "meter": 758,
+        "tempo_text": 773,
+        "metronome": 0,
+        "category": 788,
+        "ethnicity": 0,
+        "cultural_region": 0
+      },
+      "model_free_meter": 55,
+      "curated_free_meter": 55,
+      "human_annotation_records": 12,
+      "human_value_masks": {
+        "locality": 11,
+        "subtitle": 8,
+        "tonic": 11,
+        "meter": 12,
+        "tempo_text": 11,
+        "metronome": 0,
+        "category": 10,
+        "ethnicity": 0,
+        "cultural_region": 0
+      },
+      "catalogue_flags": {
+        "source_genre_unset": 0,
+        "identity_review_required": 66,
+        "semantic_unresolved": 0
+      }
+    },
+    "jiangsu2": {
+      "records": 636,
+      "nonempty_scores": 636,
+      "model_nonempty_fields": {
+        "locality": 616,
+        "subtitle": 439,
+        "tonic": 612,
+        "meter": 623,
+        "tempo_text": 610,
+        "metronome": 0,
+        "category": 636,
+        "ethnicity": 0,
+        "cultural_region": 0
+      },
+      "curated_nonempty_fields": {
+        "locality": 616,
+        "subtitle": 439,
+        "tonic": 612,
+        "meter": 623,
+        "tempo_text": 610,
+        "metronome": 0,
+        "category": 636,
+        "ethnicity": 0,
+        "cultural_region": 0
+      },
+      "model_free_meter": 2,
+      "curated_free_meter": 2,
+      "human_annotation_records": 13,
+      "human_value_masks": {
+        "locality": 12,
+        "subtitle": 9,
+        "tonic": 12,
+        "meter": 13,
+        "tempo_text": 12,
+        "metronome": 0,
+        "category": 12,
+        "ethnicity": 0,
+        "cultural_region": 0
+      },
+      "catalogue_flags": {
+        "source_genre_unset": 0,
+        "identity_review_required": 27,
+        "semantic_unresolved": 0
+      }
+    },
+    "jilin": {
+      "records": 865,
+      "nonempty_scores": 865,
+      "model_nonempty_fields": {
+        "locality": 865,
+        "subtitle": 86,
+        "tonic": 855,
+        "meter": 851,
+        "tempo_text": 271,
+        "metronome": 842,
+        "category": 865,
+        "ethnicity": 865,
+        "cultural_region": 0
+      },
+      "curated_nonempty_fields": {
+        "locality": 865,
+        "subtitle": 87,
+        "tonic": 857,
+        "meter": 851,
+        "tempo_text": 271,
+        "metronome": 844,
+        "category": 865,
+        "ethnicity": 865,
+        "cultural_region": 0
+      },
+      "model_free_meter": 38,
+      "curated_free_meter": 38,
+      "human_annotation_records": 10,
+      "human_value_masks": {
+        "locality": 10,
+        "subtitle": 4,
+        "tonic": 10,
+        "meter": 10,
+        "tempo_text": 5,
+        "metronome": 10,
+        "category": 10,
+        "ethnicity": 10,
+        "cultural_region": 0
+      },
+      "catalogue_flags": {
+        "source_genre_unset": 0,
+        "identity_review_required": 13,
+        "semantic_unresolved": 0
+      }
+    },
+    "shaanxi1": {
+      "records": 594,
+      "nonempty_scores": 594,
+      "model_nonempty_fields": {
+        "locality": 594,
+        "subtitle": 333,
+        "tonic": 590,
+        "meter": 592,
+        "tempo_text": 576,
+        "metronome": 0,
+        "category": 594,
+        "ethnicity": 0,
+        "cultural_region": 594
+      },
+      "curated_nonempty_fields": {
+        "locality": 594,
+        "subtitle": 334,
+        "tonic": 590,
+        "meter": 592,
+        "tempo_text": 576,
+        "metronome": 0,
+        "category": 594,
+        "ethnicity": 0,
+        "cultural_region": 594
+      },
+      "model_free_meter": 15,
+      "curated_free_meter": 15,
+      "human_annotation_records": 7,
+      "human_value_masks": {
+        "locality": 7,
+        "subtitle": 5,
+        "tonic": 6,
+        "meter": 7,
+        "tempo_text": 7,
+        "metronome": 0,
+        "category": 5,
+        "ethnicity": 0,
+        "cultural_region": 5
+      },
+      "catalogue_flags": {
+        "source_genre_unset": 0,
+        "identity_review_required": 11,
+        "semantic_unresolved": 0
+      }
+    },
+    "shaanxi2": {
+      "records": 715,
+      "nonempty_scores": 715,
+      "model_nonempty_fields": {
+        "locality": 714,
+        "subtitle": 477,
+        "tonic": 713,
+        "meter": 709,
+        "tempo_text": 695,
+        "metronome": 0,
+        "category": 715,
+        "ethnicity": 0,
+        "cultural_region": 715
+      },
+      "curated_nonempty_fields": {
+        "locality": 714,
+        "subtitle": 477,
+        "tonic": 713,
+        "meter": 709,
+        "tempo_text": 695,
+        "metronome": 0,
+        "category": 715,
+        "ethnicity": 0,
+        "cultural_region": 715
+      },
+      "model_free_meter": 16,
+      "curated_free_meter": 16,
+      "human_annotation_records": 6,
+      "human_value_masks": {
+        "locality": 5,
+        "subtitle": 5,
+        "tonic": 6,
+        "meter": 6,
+        "tempo_text": 6,
+        "metronome": 0,
+        "category": 5,
+        "ethnicity": 0,
+        "cultural_region": 5
+      },
+      "catalogue_flags": {
+        "source_genre_unset": 0,
+        "identity_review_required": 12,
+        "semantic_unresolved": 0
+      }
+    },
+    "shanghai": {
+      "records": 831,
+      "nonempty_scores": 831,
+      "model_nonempty_fields": {
+        "locality": 831,
+        "subtitle": 182,
+        "tonic": 829,
+        "meter": 781,
+        "tempo_text": 825,
+        "metronome": 814,
+        "category": 831,
+        "ethnicity": 0,
+        "cultural_region": 0
+      },
+      "curated_nonempty_fields": {
+        "locality": 831,
+        "subtitle": 182,
+        "tonic": 829,
+        "meter": 783,
+        "tempo_text": 825,
+        "metronome": 814,
+        "category": 831,
+        "ethnicity": 0,
+        "cultural_region": 0
+      },
+      "model_free_meter": 262,
+      "curated_free_meter": 264,
+      "human_annotation_records": 8,
+      "human_value_masks": {
+        "locality": 8,
+        "subtitle": 2,
+        "tonic": 8,
+        "meter": 8,
+        "tempo_text": 8,
+        "metronome": 8,
+        "category": 5,
+        "ethnicity": 0,
+        "cultural_region": 0
+      },
+      "catalogue_flags": {
+        "source_genre_unset": 0,
+        "identity_review_required": 25,
+        "semantic_unresolved": 0
+      }
+    },
+    "sichuan1": {
+      "records": 707,
+      "nonempty_scores": 707,
+      "model_nonempty_fields": {
+        "locality": 707,
+        "subtitle": 237,
+        "tonic": 704,
+        "meter": 684,
+        "tempo_text": 685,
+        "metronome": 0,
+        "category": 707,
+        "ethnicity": 707,
+        "cultural_region": 0
+      },
+      "curated_nonempty_fields": {
+        "locality": 707,
+        "subtitle": 237,
+        "tonic": 704,
+        "meter": 685,
+        "tempo_text": 685,
+        "metronome": 0,
+        "category": 707,
+        "ethnicity": 707,
+        "cultural_region": 0
+      },
+      "model_free_meter": 17,
+      "curated_free_meter": 17,
+      "human_annotation_records": 7,
+      "human_value_masks": {
+        "locality": 7,
+        "subtitle": 4,
+        "tonic": 7,
+        "meter": 7,
+        "tempo_text": 7,
+        "metronome": 0,
+        "category": 6,
+        "ethnicity": 6,
+        "cultural_region": 0
+      },
+      "catalogue_flags": {
+        "source_genre_unset": 0,
+        "identity_review_required": 14,
+        "semantic_unresolved": 0
+      }
+    },
+    "tianjin": {
+      "records": 610,
+      "nonempty_scores": 608,
+      "model_nonempty_fields": {
+        "locality": 596,
+        "subtitle": 233,
+        "tonic": 606,
+        "meter": 602,
+        "tempo_text": 568,
+        "metronome": 7,
+        "category": 610,
+        "ethnicity": 0,
+        "cultural_region": 0
+      },
+      "curated_nonempty_fields": {
+        "locality": 597,
+        "subtitle": 233,
+        "tonic": 607,
+        "meter": 603,
+        "tempo_text": 569,
+        "metronome": 7,
+        "category": 610,
+        "ethnicity": 0,
+        "cultural_region": 0
+      },
+      "model_free_meter": 32,
+      "curated_free_meter": 32,
+      "human_annotation_records": 6,
+      "human_value_masks": {
+        "locality": 6,
+        "subtitle": 3,
+        "tonic": 6,
+        "meter": 6,
+        "tempo_text": 6,
+        "metronome": 0,
+        "category": 5,
+        "ethnicity": 0,
+        "cultural_region": 0
+      },
+      "catalogue_flags": {
+        "source_genre_unset": 0,
+        "identity_review_required": 12,
+        "semantic_unresolved": 25
+      }
+    }
+  },
+  "human_value_mask_counts": {
+    "locality": 115,
+    "subtitle": 69,
+    "tonic": 115,
+    "meter": 117,
+    "tempo_text": 105,
+    "metronome": 25,
+    "category": 93,
+    "ethnicity": 40,
+    "cultural_region": 16
+  },
+  "human_review_status_counts": {
+    "locality:not_reviewed": 10363,
+    "subtitle:not_reviewed": 10363,
+    "tonic:not_reviewed": 10363,
+    "meter:not_reviewed": 10363,
+    "tempo_text:not_reviewed": 10363,
+    "metronome:not_reviewed": 10363,
+    "category:not_reviewed": 10363,
+    "ethnicity:not_reviewed": 10363,
+    "cultural_region:not_reviewed": 10363,
+    "locality:accepted": 110,
+    "subtitle:accepted": 59,
+    "tonic:accepted": 110,
+    "meter:accepted": 103,
+    "tempo_text:accepted": 95,
+    "metronome:absent": 93,
+    "category:accepted": 74,
+    "ethnicity:absent": 55,
+    "cultural_region:absent": 79,
+    "tempo_text:corrected": 10,
+    "subtitle:absent": 48,
+    "meter:absent": 1,
+    "category:corrected": 19,
+    "subtitle:corrected": 10,
+    "meter:corrected": 14,
+    "category:pending": 24,
+    "ethnicity:pending": 23,
+    "cultural_region:pending": 23,
+    "locality:corrected": 5,
+    "ethnicity:accepted": 37,
+    "cultural_region:accepted": 16,
+    "tempo_text:absent": 12,
+    "category:absent": 1,
+    "subtitle:pending": 1,
+    "ethnicity:corrected": 3,
+    "metronome:accepted": 21,
+    "tonic:corrected": 5,
+    "tempo_text:pending": 1,
+    "locality:absent": 3,
+    "tonic:absent": 3,
+    "metronome:corrected": 4
+  },
+  "genre_states": {
+    "source_category_present": 10394,
+    "source_has_no_genre_child": 87
+  },
+  "semantic_states": {
+    "not_separately_assessed": 10456,
+    "unresolved": 25
+  },
+  "identity_ocr_states": {
+    "two_recognizers_title_support": 7262,
+    "one_recognizer_title_support": 2763,
+    "number_seen_title_unconfirmed": 422,
+    "number_not_recovered": 5,
+    "compound_id_needs_source_relation": 29
+  },
+  "header_human_comparison": {
+    "locality": {
+      "eligible": 117,
+      "matched": 113,
+      "matched_ignoring_whitespace": 113,
+      "gt_absent": 3
+    },
+    "subtitle": {
+      "eligible": 116,
+      "matched": 108,
+      "matched_ignoring_whitespace": 108,
+      "gt_absent": 47
+    },
+    "tonic": {
+      "eligible": 117,
+      "matched": 114,
+      "matched_ignoring_whitespace": 114,
+      "gt_absent": 3
+    },
+    "meter": {
+      "eligible": 117,
+      "matched": 113,
+      "matched_ignoring_whitespace": 113,
+      "gt_absent": 1
+    },
+    "tempo_text": {
+      "eligible": 116,
+      "matched": 107,
+      "matched_ignoring_whitespace": 113,
+      "gt_absent": 12
+    },
+    "metronome": {
+      "eligible": 117,
+      "matched": 114,
+      "matched_ignoring_whitespace": 114,
+      "gt_absent": 92
+    }
+  },
+  "catalogue_human_exact_comparison": {
+    "category": {
+      "eligible": 93,
+      "matched": 77,
+      "matched_ignoring_whitespace": 77,
+      "gt_absent": 1
+    },
+    "ethnicity": {
+      "eligible": 94,
+      "matched": 54,
+      "matched_ignoring_whitespace": 54,
+      "gt_absent": 54
+    },
+    "cultural_region": {
+      "eligible": 94,
+      "matched": 78,
+      "matched_ignoring_whitespace": 78,
+      "gt_absent": 78
+    }
+  },
+  "accuracy_scope": "Normalized exact match on confirmed fields in nonempty development/active-review examples; not independent, random, or whole-library accuracy. Catalogue human labels can be deliberately coarser than the source hierarchy.",
+  "aggregation_errors": [],
+  "checked_at": "2026-11-03T15:13:09.293963+00:00",
+  "integrity": {
+    "passed": true,
+    "checked_at": "2026-11-03T15:16:06.648524+00:00",
+    "records_checked": 10481,
+    "receipt_count": 10481,
+    "frozen_inputs_checked": 64,
+    "totals": {
+      "empty": 2,
+      "human_applied": 118,
+      "source_genre_unset": 87,
+      "identity_review_required": 408,
+      "semantic_unresolved": 25
+    },
+    "flags": {
+      "locality_review": 1176,
+      "subtitle_review": 217,
+      "tonic_review": 410,
+      "catalogue_identity_review": 408,
+      "first_score_band_not_detected": 609,
+      "page_bottom_check_header_continuation": 512,
+      "tempo_text_review": 56,
+      "clipped_before_next_song": 104,
+      "meter_review": 16,
+      "printed_page_unresolved": 17,
+      "metronome_review": 9,
+      "approximate_title_anchor": 1424,
+      "title_bbox_unavailable": 1424,
+      "top_context_may_contain_previous_song": 1424,
+      "compound_song_id": 29,
+      "catalogue_semantic_review": 25,
+      "metadata_not_processed": 2,
+      "empty_score": 2
+    },
+    "scope": "All receipt/raw/model/curated records, run and input identity, catalogue equality, human-label application, aggregate hash and exact record IDs. Does not claim all OCR values are correct."
+  },
+  "score_assets": {
+    "count": 31441,
+    "matches_v260715_archive": true,
+    "all_musicxml_match_frozen_manifest": true
+  }
+}

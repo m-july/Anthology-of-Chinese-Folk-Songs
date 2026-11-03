@@ -1,0 +1,643 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Anthology of Chinese Folk Songs: portable per-song metadata",
+  "type": "object",
+  "required": [
+    "schema",
+    "dataset_version",
+    "score_source_version",
+    "view",
+    "id",
+    "volume_id",
+    "song_id",
+    "title",
+    "assets",
+    "empty_score",
+    "ocr_skipped",
+    "risk_flags",
+    "collection_province",
+    "collection_province_semantics",
+    "fields",
+    "model_diagnostics",
+    "human_supervision_labels",
+    "human_supervision_mask",
+    "human_annotation_states",
+    "human_review",
+    "catalogue",
+    "category_human_relation",
+    "parent_relation",
+    "effective_metadata_candidates",
+    "suggested_split_group",
+    "source"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema": {
+      "const": "folkmeta-release-song/1"
+    },
+    "dataset_version": {
+      "const": "v261103"
+    },
+    "score_source_version": {
+      "const": "v260715"
+    },
+    "view": {
+      "enum": [
+        "model",
+        "curated"
+      ]
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+:[A-Za-z0-9_-]+$"
+    },
+    "volume_id": {
+      "type": "string"
+    },
+    "song_id": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "assets": {
+      "type": "object",
+      "required": [
+        "musicxml",
+        "midi",
+        "preview"
+      ],
+      "properties": {
+        "musicxml": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "midi": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "preview": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "empty_score": {
+      "type": "boolean"
+    },
+    "ocr_skipped": {
+      "type": "boolean"
+    },
+    "risk_flags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "collection_province": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "collection_province_semantics": {
+      "type": "string"
+    },
+    "fields": {
+      "type": "object",
+      "required": [
+        "locality",
+        "subtitle",
+        "tonic",
+        "meter",
+        "tempo_text",
+        "metronome",
+        "category",
+        "ethnicity",
+        "cultural_region"
+      ],
+      "properties": {
+        "locality": {
+          "type": "object",
+          "required": [
+            "value",
+            "source",
+            "review_status",
+            "presence",
+            "human_label_available"
+          ],
+          "properties": {
+            "value": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "source": {
+              "type": "string"
+            },
+            "review_status": {
+              "type": "string"
+            },
+            "presence": {
+              "type": "string"
+            },
+            "human_label_available": {
+              "type": "boolean"
+            }
+          },
+          "additionalProperties": false
+        },
+        "subtitle": {
+          "type": "object",
+          "required": [
+            "value",
+            "source",
+            "review_status",
+            "presence",
+            "human_label_available"
+          ],
+          "properties": {
+            "value": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "source": {
+              "type": "string"
+            },
+            "review_status": {
+              "type": "string"
+            },
+            "presence": {
+              "type": "string"
+            },
+            "human_label_available": {
+              "type": "boolean"
+            }
+          },
+          "additionalProperties": false
+        },
+        "tonic": {
+          "type": "object",
+          "required": [
+            "value",
+            "source",
+            "review_status",
+            "presence",
+            "human_label_available"
+          ],
+          "properties": {
+            "value": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "source": {
+              "type": "string"
+            },
+            "review_status": {
+              "type": "string"
+            },
+            "presence": {
+              "type": "string"
+            },
+            "human_label_available": {
+              "type": "boolean"
+            }
+          },
+          "additionalProperties": false
+        },
+        "meter": {
+          "type": "object",
+          "required": [
+            "value",
+            "source",
+            "review_status",
+            "presence",
+            "human_label_available"
+          ],
+          "properties": {
+            "value": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "source": {
+              "type": "string"
+            },
+            "review_status": {
+              "type": "string"
+            },
+            "presence": {
+              "type": "string"
+            },
+            "human_label_available": {
+              "type": "boolean"
+            }
+          },
+          "additionalProperties": false
+        },
+        "tempo_text": {
+          "type": "object",
+          "required": [
+            "value",
+            "source",
+            "review_status",
+            "presence",
+            "human_label_available"
+          ],
+          "properties": {
+            "value": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "source": {
+              "type": "string"
+            },
+            "review_status": {
+              "type": "string"
+            },
+            "presence": {
+              "type": "string"
+            },
+            "human_label_available": {
+              "type": "boolean"
+            }
+          },
+          "additionalProperties": false
+        },
+        "metronome": {
+          "type": "object",
+          "required": [
+            "value",
+            "source",
+            "review_status",
+            "presence",
+            "human_label_available"
+          ],
+          "properties": {
+            "value": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "source": {
+              "type": "string"
+            },
+            "review_status": {
+              "type": "string"
+            },
+            "presence": {
+              "type": "string"
+            },
+            "human_label_available": {
+              "type": "boolean"
+            }
+          },
+          "additionalProperties": false
+        },
+        "category": {
+          "type": "object",
+          "required": [
+            "value",
+            "source",
+            "review_status",
+            "presence",
+            "human_label_available"
+          ],
+          "properties": {
+            "value": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "source": {
+              "type": "string"
+            },
+            "review_status": {
+              "type": "string"
+            },
+            "presence": {
+              "type": "string"
+            },
+            "human_label_available": {
+              "type": "boolean"
+            }
+          },
+          "additionalProperties": false
+        },
+        "ethnicity": {
+          "type": "object",
+          "required": [
+            "value",
+            "source",
+            "review_status",
+            "presence",
+            "human_label_available"
+          ],
+          "properties": {
+            "value": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "source": {
+              "type": "string"
+            },
+            "review_status": {
+              "type": "string"
+            },
+            "presence": {
+              "type": "string"
+            },
+            "human_label_available": {
+              "type": "boolean"
+            }
+          },
+          "additionalProperties": false
+        },
+        "cultural_region": {
+          "type": "object",
+          "required": [
+            "value",
+            "source",
+            "review_status",
+            "presence",
+            "human_label_available"
+          ],
+          "properties": {
+            "value": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "source": {
+              "type": "string"
+            },
+            "review_status": {
+              "type": "string"
+            },
+            "presence": {
+              "type": "string"
+            },
+            "human_label_available": {
+              "type": "boolean"
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "model_diagnostics": {
+      "type": "object",
+      "required": [
+        "locality",
+        "subtitle",
+        "tonic",
+        "meter",
+        "tempo_text",
+        "metronome",
+        "category",
+        "ethnicity",
+        "cultural_region"
+      ],
+      "properties": {
+        "locality": {
+          "type": "object"
+        },
+        "subtitle": {
+          "type": "object"
+        },
+        "tonic": {
+          "type": "object"
+        },
+        "meter": {
+          "type": "object"
+        },
+        "tempo_text": {
+          "type": "object"
+        },
+        "metronome": {
+          "type": "object"
+        },
+        "category": {
+          "type": "object"
+        },
+        "ethnicity": {
+          "type": "object"
+        },
+        "cultural_region": {
+          "type": "object"
+        }
+      },
+      "additionalProperties": false
+    },
+    "human_supervision_labels": {
+      "type": "object",
+      "required": [
+        "locality",
+        "subtitle",
+        "tonic",
+        "meter",
+        "tempo_text",
+        "metronome",
+        "category",
+        "ethnicity",
+        "cultural_region"
+      ],
+      "properties": {
+        "locality": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "subtitle": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "tonic": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "meter": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "tempo_text": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "metronome": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "category": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "ethnicity": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "cultural_region": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "human_supervision_mask": {
+      "type": "object",
+      "required": [
+        "locality",
+        "subtitle",
+        "tonic",
+        "meter",
+        "tempo_text",
+        "metronome",
+        "category",
+        "ethnicity",
+        "cultural_region"
+      ],
+      "properties": {
+        "locality": {
+          "type": "boolean"
+        },
+        "subtitle": {
+          "type": "boolean"
+        },
+        "tonic": {
+          "type": "boolean"
+        },
+        "meter": {
+          "type": "boolean"
+        },
+        "tempo_text": {
+          "type": "boolean"
+        },
+        "metronome": {
+          "type": "boolean"
+        },
+        "category": {
+          "type": "boolean"
+        },
+        "ethnicity": {
+          "type": "boolean"
+        },
+        "cultural_region": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": false
+    },
+    "human_annotation_states": {
+      "type": "object",
+      "required": [
+        "locality",
+        "subtitle",
+        "tonic",
+        "meter",
+        "tempo_text",
+        "metronome",
+        "category",
+        "ethnicity",
+        "cultural_region"
+      ],
+      "properties": {
+        "locality": {
+          "type": "object"
+        },
+        "subtitle": {
+          "type": "object"
+        },
+        "tonic": {
+          "type": "object"
+        },
+        "meter": {
+          "type": "object"
+        },
+        "tempo_text": {
+          "type": "object"
+        },
+        "metronome": {
+          "type": "object"
+        },
+        "category": {
+          "type": "object"
+        },
+        "ethnicity": {
+          "type": "object"
+        },
+        "cultural_region": {
+          "type": "object"
+        }
+      },
+      "additionalProperties": false
+    },
+    "human_review": {
+      "type": [
+        "object",
+        "null"
+      ]
+    },
+    "catalogue": {
+      "type": "object"
+    },
+    "category_human_relation": {
+      "type": [
+        "object",
+        "null"
+      ]
+    },
+    "parent_relation": {
+      "type": [
+        "object",
+        "null"
+      ]
+    },
+    "effective_metadata_candidates": {
+      "type": "object"
+    },
+    "suggested_split_group": {
+      "type": "string"
+    },
+    "source": {
+      "type": "object"
+    }
+  }
+}

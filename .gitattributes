@@ -1,0 +1,4 @@
+# Preserve release bytes across clones so SHA256SUMS remains valid.
+* -text
+*.mid binary
+*.png binary

@@ -1,0 +1,244 @@
+{
+  "schema": "folkmeta-release-index/1",
+  "dataset_version": "v261103",
+  "score_source_version": "v260715",
+  "records": 10481,
+  "nonempty_scores": 10479,
+  "empty_score_ids": [
+    "tianjin:582",
+    "tianjin:584"
+  ],
+  "default_view": "curated",
+  "schema_path": "metadata/schema.json",
+  "catalog_path": "metadata/catalog.json",
+  "quality_path": "metadata/quality.json",
+  "provenance_path": "metadata/provenance.json",
+  "assets_path": "metadata/assets.jsonl",
+  "volumes": {
+    "beijing": {
+      "records": 516,
+      "nonempty_scores": 516,
+      "files": {
+        "model": {
+          "path": "metadata/model/beijing.jsonl",
+          "sha256": "d57bffb9e5bd2a195171220c8a8ab3f0f70cf3a869dba7804cca11459014d9f8",
+          "bytes": 8702526
+        },
+        "curated": {
+          "path": "metadata/curated/beijing.jsonl",
+          "sha256": "ef2101b50f98aea7a1ad9e69067544903a93afc0bae09c33f5c7fca3d5bf7311",
+          "bytes": 9000864
+        }
+      }
+    },
+    "guangdong": {
+      "records": 1073,
+      "nonempty_scores": 1073,
+      "files": {
+        "model": {
+          "path": "metadata/model/guangdong.jsonl",
+          "sha256": "41cebd0910e897f9c1bfaa07a7683aec9615d643a33b89d8e601d150b89d88d5",
+          "bytes": 19588699
+        },
+        "curated": {
+          "path": "metadata/curated/guangdong.jsonl",
+          "sha256": "6dbaf977a55005263de70c09088443dc4441c827810ac472828c0dac7e15be58",
+          "bytes": 20205344
+        }
+      }
+    },
+    "hainan": {
+      "records": 959,
+      "nonempty_scores": 959,
+      "files": {
+        "model": {
+          "path": "metadata/model/hainan.jsonl",
+          "sha256": "9ada8251383f5e57f6b92ba161cb0329e4660ff18e53a79674d3c1e458cb3b4c",
+          "bytes": 17221413
+        },
+        "curated": {
+          "path": "metadata/curated/hainan.jsonl",
+          "sha256": "fa4aadc68640799f0dd153a6a6155dc85c0830a1ec1db6d2bca9d3acb7dd3084",
+          "bytes": 17979524
+        }
+      }
+    },
+    "hebei1": {
+      "records": 513,
+      "nonempty_scores": 513,
+      "files": {
+        "model": {
+          "path": "metadata/model/hebei1.jsonl",
+          "sha256": "9d7eb878856201e8ed04967e25b154d4f6c8706ca2651458597e87f91aef5002",
+          "bytes": 8899398
+        },
+        "curated": {
+          "path": "metadata/curated/hebei1.jsonl",
+          "sha256": "b810a12ec8ccdfd35f56ffece136bc854f74bcc05c102016fc00993239701b6a",
+          "bytes": 9198419
+        }
+      }
+    },
+    "hebei2": {
+      "records": 687,
+      "nonempty_scores": 687,
+      "files": {
+        "model": {
+          "path": "metadata/model/hebei2.jsonl",
+          "sha256": "e99446d4aab4ce0ac2760ab655420f0a06dffdafe9706f37992667d4b33a0039",
+          "bytes": 12020655
+        },
+        "curated": {
+          "path": "metadata/curated/hebei2.jsonl",
+          "sha256": "a13e91a96da653c50a86aa0d787650fcba54223d6d438baaf2fdde4959716c66",
+          "bytes": 12414330
+        }
+      }
+    },
+    "henan": {
+      "records": 987,
+      "nonempty_scores": 987,
+      "files": {
+        "model": {
+          "path": "metadata/model/henan.jsonl",
+          "sha256": "5f7a9395cc1bc9f2c236ed5beae3acd774a450d887b0a586f5b7c38668970419",
+          "bytes": 14275185
+        },
+        "curated": {
+          "path": "metadata/curated/henan.jsonl",
+          "sha256": "6f1ec111d97537e0da78b35690e2310b124706a7e7882bff47f85e15f77ab282",
+          "bytes": 14822973
+        }
+      }
+    },
+    "jiangsu1": {
+      "records": 788,
+      "nonempty_scores": 788,
+      "files": {
+        "model": {
+          "path": "metadata/model/jiangsu1.jsonl",
+          "sha256": "c5bf13c5d47319bae292ee7f0c605d0155258307901f6c1df7f1486280321476",
+          "bytes": 13837581
+        },
+        "curated": {
+          "path": "metadata/curated/jiangsu1.jsonl",
+          "sha256": "79dcec35160ae55843485d2ac03a61f11a8c5b4f4bea1e9757f4dfeab8709685",
+          "bytes": 14376815
+        }
+      }
+    },
+    "jiangsu2": {
+      "records": 636,
+      "nonempty_scores": 636,
+      "files": {
+        "model": {
+          "path": "metadata/model/jiangsu2.jsonl",
+          "sha256": "2a7a5c28b9765dd5879f1a23f513417503bdbfae2500aaa989877c0b8eed4dd1",
+          "bytes": 11352014
+        },
+        "curated": {
+          "path": "metadata/curated/jiangsu2.jsonl",
+          "sha256": "7bda17e3a8e32eaef79caf6f73fa2b174fa96595017738d2e0de4adf5072434e",
+          "bytes": 11868020
+        }
+      }
+    },
+    "jilin": {
+      "records": 865,
+      "nonempty_scores": 865,
+      "files": {
+        "model": {
+          "path": "metadata/model/jilin.jsonl",
+          "sha256": "40858cee4624fec3a4dee488a654d0a2acd6860de23d63864380c98ab76772bc",
+          "bytes": 14111160
+        },
+        "curated": {
+          "path": "metadata/curated/jilin.jsonl",
+          "sha256": "38cec87922aa89561ba603eca326a298431af744baf69aca41c24250f33442a8",
+          "bytes": 14727562
+        }
+      }
+    },
+    "shaanxi1": {
+      "records": 594,
+      "nonempty_scores": 594,
+      "files": {
+        "model": {
+          "path": "metadata/model/shaanxi1.jsonl",
+          "sha256": "6f98cd168b0ae09281753f44ecd6095491bb0f4b9478fd27efc39df7715b8d9b",
+          "bytes": 10635709
+        },
+        "curated": {
+          "path": "metadata/curated/shaanxi1.jsonl",
+          "sha256": "2d164142b71f428b24199ff42e43d8760bf3ec22e0f53021159ea2af51170051",
+          "bytes": 11039395
+        }
+      }
+    },
+    "shaanxi2": {
+      "records": 715,
+      "nonempty_scores": 715,
+      "files": {
+        "model": {
+          "path": "metadata/model/shaanxi2.jsonl",
+          "sha256": "578b3d26a73200a40bc5e1d4f6e26f8b9f060442cba968ce07de33833667c656",
+          "bytes": 13031850
+        },
+        "curated": {
+          "path": "metadata/curated/shaanxi2.jsonl",
+          "sha256": "e99fb7a086832a298c6472af30b965805904526e07d8c8910b25fed451a5d32d",
+          "bytes": 13495825
+        }
+      }
+    },
+    "shanghai": {
+      "records": 831,
+      "nonempty_scores": 831,
+      "files": {
+        "model": {
+          "path": "metadata/model/shanghai.jsonl",
+          "sha256": "f0305821f6e9d5cb6fd0323720dc188c4c4db549ef2b54abf476d695c05b11b7",
+          "bytes": 15218681
+        },
+        "curated": {
+          "path": "metadata/curated/shanghai.jsonl",
+          "sha256": "58bdc5bad515e2de03d43972853289ba4a6289f74d6644d4d8151ce45ced626f",
+          "bytes": 15744204
+        }
+      }
+    },
+    "sichuan1": {
+      "records": 707,
+      "nonempty_scores": 707,
+      "files": {
+        "model": {
+          "path": "metadata/model/sichuan1.jsonl",
+          "sha256": "990c150c83194315f56d584a14d2bc1cb004cf3bbf01b3d766ecb242e384dd75",
+          "bytes": 12898287
+        },
+        "curated": {
+          "path": "metadata/curated/sichuan1.jsonl",
+          "sha256": "559349a6dfbd99d39cc990cd9c12a965ba984bac4d9e3232afb26127f3215710",
+          "bytes": 13523013
+        }
+      }
+    },
+    "tianjin": {
+      "records": 610,
+      "nonempty_scores": 608,
+      "files": {
+        "model": {
+          "path": "metadata/model/tianjin.jsonl",
+          "sha256": "b3db0c5d2c7377947c46efa337bb75439b881ffd2eb9e38d267d048b33669f75",
+          "bytes": 10617565
+        },
+        "curated": {
+          "path": "metadata/curated/tianjin.jsonl",
+          "sha256": "27b3b30a8085335d3f53325fce9123f770e8401605baeaf67d2952af778ebb40",
+          "bytes": 11010670
+        }
+      }
+    }
+  },
+  "visual_audit_path": "metadata/visual_audit.json"
+}
